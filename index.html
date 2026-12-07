@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Smile Dental Clinic — Modern dental care in a calm, comfortable space. Whitening, implants, clear aligners, root canal, cleaning, and kids dentistry.">
+  <title>Smile — Modern Dental Clinic</title>
+
+  <!-- Progressive enhancement flag so scroll-reveal never hides content if JS is off -->
+  <script>document.documentElement.classList.add('js-enabled');</script>
+
+  <!-- Typography: Poppins (headings), Inter (body), Cairo (Arabic) with clean system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700&family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip_link">Skip to main content</a>
+
+  <div class="site-shell">
+    <!-- ================================================================
+         1. STICKY NAVBAR
+         Shrinks and increases backdrop blur on scroll; drawer on mobile.
+         ================================================================ -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#hero" class="brand-link" aria-label="Smile Home" data-i18n-aria="brand_aria">
+          <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="12" fill="#0D3E7C"></rect>
+            <path d="M10 19.5C12.2 23.5 23.8 23.5 26 19.5" stroke="#5BAFF9" stroke-width="2.8" stroke-linecap="round"></path>
+            <circle cx="13" cy="14" r="1.6" fill="#EAF6FF"></circle>
+            <circle cx="23" cy="14" r="1.6" fill="#EAF6FF"></circle>
+          </svg>
+          <!-- Brand name "Smile" always stays in English even in Arabic RTL mode -->
+          <span class="brand-wordmark">Smile</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary Navigation" data-i18n-aria="nav_primary_aria">
+          <a href="#hero" class="nav-link is-active" data-section-link="hero" data-i18n="nav_home">Home</a>
+          <a href="#services" class="nav-link" data-section-link="services" data-i18n="nav_services">Services</a>
+          <a href="#doctors" class="nav-link" data-section-link="doctors" data-i18n="nav_doctors">Doctors</a>
+          <a href="#contact" class="nav-link" data-section-link="contact" data-i18n="nav_contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button id="lang-toggle" type="button" class="lang-toggle" aria-label="Switch language to Arabic" data-i18n-aria="lang_toggle_aria">
+            <svg class="icon-sm icon-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 8l6 6"></path>
+              <path d="M4 14l6-6 2-3"></path>
+              <path d="M2 5h12"></path>
+              <path d="M7 2h1"></path>
+              <path d="M22 22l-5-10-5 10"></path>
+              <path d="M14 18h6"></path>
+            </svg>
+            <span id="lang-label">AR</span>
+          </button>
+
+          <a href="#booking" class="btn-cta btn-nav" data-i18n="nav_book">Book Now</a>
+
+          <button id="menu-btn" type="button" class="menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav" data-i18n-aria="menu_open_aria">
+            <svg class="icon-md menu-icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+            <svg class="icon-md menu-icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile Navigation" data-i18n-aria="nav_mobile_aria" hidden>
+        <a href="#hero" class="mobile-nav-link is-active" data-section-link="hero" data-i18n="nav_home">Home</a>
+        <a href="#services" class="mobile-nav-link" data-section-link="services" data-i18n="nav_services">Services</a>
+        <a href="#doctors" class="mobile-nav-link" data-section-link="doctors" data-i18n="nav_doctors">Doctors</a>
+        <a href="#contact" class="mobile-nav-link" data-section-link="contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main-content" class="site-main">
+      <!-- ================================================================
+           2. HERO SECTION (Dark Navy + Glowing Blue Orbs + Animated Smile SVG)
+           ================================================================ -->
+      <section id="hero" class="hero-section">
+        <div class="hero-orb hero-orb--left" data-parallax-depth="18" aria-hidden="true"></div>
+        <div class="hero-orb hero-orb--right" data-parallax-depth="-24" aria-hidden="true"></div>
+
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="hero-badge reveal" data-reveal-delay="0">
+              <svg class="icon-sm icon-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2l2.4 2.1 3.1-.3.8 3 2.7 1.6-1 3 1 3-2.7 1.6-.8 3-3.1-.3L12 22l-2.4-2.1-3.1.3-.8-3L3 15.6l1-3-1-3 2.7-1.6.8-3 3.1.3L12 2z"></path>
+                <path d="M9 12l2 2 4-4"></path>
+              </svg>
+              <span data-i18n="hero_badge">Modern Gentle Dentistry</span>
+            </div>
+
+            <!-- Word-by-word fade-up headline populated cleanly by script.js with fallback text -->
+            <h1 id="hero-headline" class="hero-title" data-i18n-words="hero_title">Your Smile, Our Passion</h1>
+
+            <p class="hero-subtitle reveal" data-reveal-delay="180" data-i18n="hero_subtitle">
+              Modern dental care in a calm, comfortable space.
+            </p>
+
+            <div class="hero-ctas reveal" data-reveal-delay="260">
+              <a href="#booking" class="btn-cta btn-hero-primary">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="4"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span data-i18n="hero_cta_primary">Book Appointment</span>
+              </a>
+
+              <a href="#services" class="btn-secondary btn-hero-secondary" data-i18n="hero_cta_secondary">
+                Our Services
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual-col" data-parallax-depth="10">
+            <div class="hero-visual-float">
+              <div class="hero-visual-halo" aria-hidden="true"></div>
+
+              <div class="hero-visual-card">
+                <!-- Large Offline Inline SVG: Radiant Glacier Smile & Gleaming Tooth Emblem -->
+                <svg class="hero-smile-svg" viewBox="0 0 520 400" preserveAspectRatio="xMidYMid slice" fill="none" role="img" aria-label="Animated glowing dental smile illustration" data-i18n-aria="hero_svg_aria">
+                  <defs>
+                    <radialGradient id="heroBgGlow" cx="50%" cy="46%" r="54%">
+                      <stop offset="0%" stop-color="#1579E6" stop-opacity="0.45"></stop>
+                      <stop offset="60%" stop-color="#0D3E7C" stop-opacity="0.75"></stop>
+                      <stop offset="100%" stop-color="#0A1F44" stop-opacity="1"></stop>
+                    </radialGradient>
+                    <linearGradient id="toothBodyGrad" x1="180" y1="80" x2="340" y2="300" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#EAF6FF"></stop>
+                      <stop offset="55%" stop-color="#B9DEFF"></stop>
+                      <stop offset="100%" stop-color="#5BAFF9"></stop>
+                    </linearGradient>
+                    <linearGradient id="toothInnerSheen" x1="210" y1="95" x2="275" y2="210" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#EAF6FF" stop-opacity="0.95"></stop>
+                      <stop offset="100%" stop-color="#EAF6FF" stop-opacity="0"></stop>
+                    </linearGradient>
+                    <linearGradient id="smileArcGrad" x1="150" y1="220" x2="370" y2="265" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#1579E6"></stop>
+                      <stop offset="50%" stop-color="#5BAFF9"></stop>
+                      <stop offset="100%" stop-color="#EAF6FF"></stop>
+                    </linearGradient>
+                    <linearGradient id="ringStrokeGrad" x1="100" y1="60" x2="420" y2="320" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#5BAFF9" stop-opacity="0.7"></stop>
+                      <stop offset="50%" stop-color="#1579E6" stop-opacity="0.18"></stop>
+                      <stop offset="100%" stop-color="#B9DEFF" stop-opacity="0.65"></stop>
+                    </linearGradient>
+                  </defs>
+
+                  <!-- Deep Navy Studio Backdrop -->
+                  <rect width="520" height="400" fill="url(#heroBgGlow)"></rect>
+
+                  <!-- Subtle Digital Scan Orbit Rings -->
+                  <circle cx="260" cy="186" r="144" stroke="url(#ringStrokeGrad)" stroke-width="1.2" stroke-dasharray="6 8"></circle>
+                  <circle cx="260" cy="186" r="114" stroke="#5BAFF9" stroke-opacity="0.24" stroke-width="1.5"></circle>
+                  <ellipse cx="260" cy="196" rx="164" ry="74" transform="rotate(-12 260 196)" stroke="#B9DEFF" stroke-opacity="0.22" stroke-width="1.2"></ellipse>
+
+                  <!-- Soft Ambient Backlight Behind Tooth -->
+                  <circle cx="260" cy="176" r="90" fill="#1579E6" fill-opacity="0.26"></circle>
+                  <circle cx="260" cy="176" r="64" fill="#5BAFF9" fill-opacity="0.22"></circle>
+
+                  <!-- Sculpted Tooth Illustration -->
+                  <path d="M214 96C191 96 173 114 173 140C173 166 184 190 191 218C197 242 201 278 216 286C228 292 237 268 244 246C249 230 254 224 260 224C266 224 271 230 276 246C283 268 292 292 304 286C319 278 323 242 329 218C336 190 347 166 347 140C347 114 329 96 306 96C290 96 277 105 268 109C263 111 257 111 252 109C243 105 230 96 214 96Z" fill="url(#toothBodyGrad)" stroke="#EAF6FF" stroke-opacity="0.7" stroke-width="2"></path>
+
+                  <!-- Glossy Enamel Highlight -->
+                  <path d="M206 113C193 117 187 129 188 144C189 156 192 167 196 177C199 160 204 139 217 126C224 119 233 115 243 114C231 109 217 109 206 113Z" fill="url(#toothInnerSheen)"></path>
+
+                  <!-- Joyful Smile Arc Across Center -->
+                  <path d="M218 164C234 185 286 185 302 164" stroke="#0D3E7C" stroke-width="5.5" stroke-linecap="round"></path>
+                  <path d="M218 164C234 185 286 185 302 164" stroke="#1579E6" stroke-width="2.5" stroke-linecap="round"></path>
+                  <circle cx="232" cy="142" r="4.5" fill="#0A1F44"></circle>
+                  <circle cx="288" cy="142" r="4.5" fill="#0A1F44"></circle>
+
+                  <!-- Radiant Outer Smile Wave -->
+                  <path d="M138 232C184 282 336 282 382 232" stroke="url(#smileArcGrad)" stroke-width="4" stroke-linecap="round" stroke-opacity="0.88"></path>
+
+                  <!-- Digital Scanning Nodes -->
+                  <circle cx="122" cy="144" r="5" fill="#5BAFF9"></circle>
+                  <circle cx="398" cy="150" r="4" fill="#B9DEFF"></circle>
+                  <circle cx="380" cy="258" r="5" fill="#1579E6"></circle>
+                  <circle cx="148" cy="252" r="3.5" fill="#EAF6FF"></circle>
+
+                  <!-- Inner Twinkling Sparkles -->
+                  <g class="svg-sparkle-1">
+                    <path d="M358 84L362.5 99.5L378 104L362.5 108.5L358 124L353.5 108.5L338 104L353.5 99.5L358 84Z" fill="#EAF6FF"></path>
+                  </g>
+                  <g class="svg-sparkle-2">
+                    <path d="M150 96L153 106L163 109L153 112L150 122L147 112L137 109L147 106L150 96Z" fill="#5BAFF9"></path>
+                  </g>
+                  <g class="svg-sparkle-3">
+                    <path d="M396 206L398.5 214.5L407 217L398.5 219.5L396 228L393.5 219.5L385 217L393.5 214.5L396 206Z" fill="#B9DEFF"></path>
+                  </g>
+                </svg>
+
+                <!-- Floating Glassmorphic Badge Card -->
+                <div class="hero-status-card">
+                  <div class="hero-status-left">
+                    <div class="hero-status-icon" aria-hidden="true">
+                      <svg class="icon-md" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <p class="hero-status-title" data-i18n="hero_card_title">Pain-Free Digital Care</p>
+                      <p class="hero-status-sub" data-i18n="hero_card_sub">3D Scanning &amp; Gentle Laser</p>
+                    </div>
+                  </div>
+                  <span class="hero-rating" aria-label="4.9 out of 5 stars" data-i18n-aria="rating_aria">4.9 &#9733;</span>
+                </div>
+              </div>
+
+              <!-- Outer Twinkling Sparkle Highlights -->
+              <svg class="sparkle sparkle--tr" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z"></path>
+              </svg>
+              <svg class="sparkle sparkle--bl" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z"></path>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           3. SERVICES SECTION (Ice Blue — 6 Cards with Hover Lift & Icon Anim)
+           ================================================================ -->
+      <section id="services" class="services-section">
+        <div class="container section-stack">
+          <div class="section-header-row reveal">
+            <div class="section-heading-group">
+              <span class="eyebrow eyebrow--light" data-i18n="services_eyebrow">Specialized Treatments</span>
+              <h2 class="section-title section-title--light" data-i18n="services_title">Gentle Care for Every Smile</h2>
+            </div>
+
+            <a href="#booking" class="section-link section-link--light">
+              <span data-i18n="services_view_all">View All Services</span>
+              <svg class="icon-md icon-arrow icon-flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+
+          <div class="services-grid">
+            <!-- 1. Whitening -->
+            <article class="service-card reveal" data-reveal-delay="0" data-service-key="Whitening">
+              <div class="service-icon-box" aria-hidden="true">
+                <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6L12 3z"></path>
+                  <path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z"></path>
+                  <path d="M5 16l.7 1.8L7.5 18.5l-1.8.7L5 21l-.7-1.8L2.5 18.5l1.8-.7L5 16z"></path>
+                </svg>
+              </div>
+              <div class="service-body">
+                <h3 class="service-title" data-i18n="srv_whitening">Whitening</h3>
+                <p class="service-desc" data-i18n="srv_whitening_desc">
+                  Enamel-safe LED brightening that lifts years of stains in a single calm 45-minute visit.
+                </p>
+              </div>
+            </article>
+
+            <!-- 2. Implants -->
+            <article class="service-card reveal" data-reveal-delay="80" data-service-key="Implants">
+              <div class="service-icon-box" aria-hidden="true">
+                <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7.5 4.5C6 4.5 5 6 5.5 8c.4 1.5 1.5 2.5 3.5 2.5h6c2 0 3.1-1 3.5-2.5.5-2-.5-3.5-2-3.5-1.4 0-2.5.8-4.5.8s-3.1-.8-4.5-.8z"></path>
+                  <path d="M9 10.5v2.5l6-1.5"></path>
+                  <path d="M9 14.5l6-1.5"></path>
+                  <path d="M9.5 17.5l5-1.2"></path>
+                  <path d="M10.5 20.5h3"></path>
+                </svg>
+              </div>
+              <div class="service-body">
+                <h3 class="service-title" data-i18n="srv_implants">Implants</h3>
+                <p class="service-desc" data-i18n="srv_implants_desc">
+                  3D-guided biocompatible titanium implants crafted to look, feel, and function like natural teeth.
+                </p>
+              </div>
+            </article>
+
+            <!-- 3. Aligners -->
+            <article class="service-card reveal" data-reveal-delay="160" data-service-key="Aligners">
+              <div class="service-icon-box" aria-hidden="true">
+                <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 13c0-4.4 3.6-8 8-8s8 3.6 8 8"></path>
+                  <path d="M4 13c0 2.8 1.5 5 3.5 5h9c2 0 3.5-2.2 3.5-5"></path>
+                  <line x1="8.5" y1="7" x2="8.5" y2="17.5"></line>
+                  <line x1="12" y1="5.5" x2="12" y2="17.5"></line>
+                  <line x1="15.5" y1="7" x2="15.5" y2="17.5"></line>
+                </svg>
+              </div>
+              <div class="service-body">
+                <h3 class="service-title" data-i18n="srv_aligners">Aligners</h3>
+                <p class="service-desc" data-i18n="srv_aligners_desc">
+                  Crystal-clear removable aligners custom-mapped from digital scans—no messy impressions.
+                </p>
+              </div>
+            </article>
+
+            <!-- 4. Root Canal -->
+            <article class="service-card reveal" data-reveal-delay="240" data-service-key="Root Canal">
+              <div class="service-icon-box" aria-hidden="true">
+                <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8.5 3.5C6.2 3.5 4.5 5.4 4.5 8c0 2.5 1.1 4.8 1.8 7.5.6 2.3 1 5.5 2.4 5.5 1.2 0 1.8-2.4 2.4-4.5.3-.9.6-1.3.9-1.3s.6.4.9 1.3c.6 2.1 1.2 4.5 2.4 4.5 1.4 0 1.8-3.2 2.4-5.5.7-2.7 1.8-5 1.8-7.5 0-2.6-1.7-4.5-4-4.5-1.5 0-2.6.8-3.5 1.1-.9-.3-2-1.1-3.5-1.1z"></path>
+                  <path d="M12 8.5v4"></path>
+                  <path d="M10 10.5h4"></path>
+                </svg>
+              </div>
+              <div class="service-body">
+                <h3 class="service-title" data-i18n="srv_rootcanal">Root Canal</h3>
+                <p class="service-desc" data-i18n="srv_rootcanal_desc">
+                  Microscopic, pain-managed endodontic care that relieves discomfort and preserves your natural tooth.
+                </p>
+              </div>
+            </article>
+
+            <!-- 5. Cleaning -->
+            <article class="service-card reveal" data-reveal-delay="320" data-service-key="Cleaning">
+              <div class="service-icon-box" aria-hidden="true">
+                <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3.5C12 3.5 6.5 9.6 6.5 13.8a5.5 5.5 0 0 0 11 0C17.5 9.6 12 3.5 12 3.5z"></path>
+                  <path d="M10 14.5a2.2 2.2 0 0 0 2 2"></path>
+                </svg>
+              </div>
+              <div class="service-body">
+                <h3 class="service-title" data-i18n="srv_cleaning">Cleaning</h3>
+                <p class="service-desc" data-i18n="srv_cleaning_desc">
+                  Gentle ultrasonic scaling and warm air-polishing to keep gums healthy and breath fresh.
+                </p>
+              </div>
+            </article>
+
+            <!-- 6. Kids Dentistry -->
+            <article class="service-card reveal" data-reveal-delay="400" data-service-key="Kids Dentistry">
+              <div class="service-icon-box" aria-hidden="true">
+                <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <path d="M8.5 14c1 1.8 2.2 2.5 3.5 2.5s2.5-.7 3.5-2.5"></path>
+                  <circle cx="9.2" cy="9.8" r="1" fill="currentColor" stroke="none"></circle>
+                  <circle cx="14.8" cy="9.8" r="1" fill="currentColor" stroke="none"></circle>
+                </svg>
+              </div>
+              <div class="service-body">
+                <h3 class="service-title" data-i18n="srv_kids">Kids Dentistry</h3>
+                <p class="service-desc" data-i18n="srv_kids_desc">
+                  Warm, playful checkups and protective sealants designed to build lifelong confidence.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           4. STATS STRIP (Dark Navy — Animated Count-Up Numbers)
+           ================================================================ -->
+      <section id="stats" class="stats-section" aria-label="Clinic statistics" data-i18n-aria="stats_aria">
+        <div class="container stats-grid">
+          <div class="stat-item reveal" data-reveal-delay="0">
+            <span class="stat-value" data-count-target="15" data-count-suffix="+">15+</span>
+            <span class="stat-label" data-i18n="stat_years">Years of Experience</span>
+          </div>
+          <div class="stat-item reveal" data-reveal-delay="80">
+            <span class="stat-value" data-count-target="18400" data-count-suffix="+">18,400+</span>
+            <span class="stat-label" data-i18n="stat_patients">Happy Patients</span>
+          </div>
+          <div class="stat-item reveal" data-reveal-delay="160">
+            <span class="stat-value" data-count-target="12" data-count-suffix="">12</span>
+            <span class="stat-label" data-i18n="stat_doctors">Specialist Doctors</span>
+          </div>
+          <div class="stat-item reveal" data-reveal-delay="240">
+            <span class="stat-value" data-count-target="32500" data-count-suffix="+">32,500+</span>
+            <span class="stat-label" data-i18n="stat_procedures">Successful Procedures</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           5. BEFORE / AFTER DRAGGABLE COMPARISON SLIDER (Ice Blue)
+           ================================================================ -->
+      <section id="transformations" class="ba-section">
+        <div class="container ba-grid">
+          <div class="ba-copy reveal" data-reveal-delay="0">
+            <span class="eyebrow eyebrow--light" data-i18n="ba_eyebrow">Real Transformations</span>
+            <h2 class="section-title section-title--light" data-i18n="ba_title">See the Difference Precision Makes</h2>
+            <p class="section-desc" data-i18n="ba_desc">
+              Drag the slider to compare a natural smile before and after our combined clear aligner and LED whitening program.
+            </p>
+            <div class="ba-tags">
+              <span class="pill-tag" data-i18n="ba_tag1">6 Months Aligners</span>
+              <span class="pill-tag" data-i18n="ba_tag2">1 Whitening Session</span>
+            </div>
+          </div>
+
+          <div class="ba-slider-col reveal" data-reveal-delay="120">
+            <div id="ba-container" class="ba-stage" style="--ba-pos: 50%;">
+              <!-- AFTER Layer (Full width base — bright, aligned, luminous smile) -->
+              <div class="ba-layer ba-layer--after">
+                <svg class="ba-svg" viewBox="0 0 720 360" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Bright aligned smile after dental treatment" data-i18n-aria="ba_after_aria">
+                  <defs>
+                    <linearGradient id="afterBackdrop" x1="0" y1="0" x2="720" y2="360" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#0A1F44"></stop>
+                      <stop offset="50%" stop-color="#0D3E7C"></stop>
+                      <stop offset="100%" stop-color="#0A1F44"></stop>
+                    </linearGradient>
+                    <radialGradient id="afterGlow" cx="50%" cy="50%" r="48%">
+                      <stop offset="0%" stop-color="#5BAFF9" stop-opacity="0.45"></stop>
+                      <stop offset="65%" stop-color="#1579E6" stop-opacity="0.18"></stop>
+                      <stop offset="100%" stop-color="#0A1F44" stop-opacity="0"></stop>
+                    </radialGradient>
+                    <linearGradient id="afterEnamel" x1="360" y1="120" x2="360" y2="245" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#EAF6FF"></stop>
+                      <stop offset="100%" stop-color="#B9DEFF"></stop>
+                    </linearGradient>
+                  </defs>
+                  <rect width="720" height="360" fill="url(#afterBackdrop)"></rect>
+                  <rect width="720" height="360" fill="url(#afterGlow)"></rect>
+
+                  <!-- Subtle Digital Grid Lines -->
+                  <line x1="360" y1="24" x2="360" y2="336" stroke="#5BAFF9" stroke-opacity="0.22" stroke-dasharray="4 6"></line>
+                  <line x1="90" y1="180" x2="630" y2="180" stroke="#5BAFF9" stroke-opacity="0.18" stroke-dasharray="4 6"></line>
+
+                  <!-- Mouth Cavity Dark Backdrop -->
+                  <path d="M168 176C228 118 492 118 552 176C492 254 228 254 168 176Z" fill="#0A1F44" stroke="#5BAFF9" stroke-opacity="0.55" stroke-width="2"></path>
+
+                  <!-- Aligned Gum Line -->
+                  <path d="M188 168C250 130 470 130 532 168" stroke="#1579E6" stroke-width="10" stroke-linecap="round" stroke-opacity="0.6"></path>
+
+                  <!-- Upper Aligned Luminous Teeth -->
+                  <g fill="url(#afterEnamel)" stroke="#1579E6" stroke-opacity="0.35" stroke-width="1.4">
+                    <rect x="200" y="152" width="32" height="36" rx="8"></rect>
+                    <rect x="234" y="144" width="38" height="44" rx="9"></rect>
+                    <rect x="274" y="139" width="41" height="49" rx="10"></rect>
+                    <rect x="317" y="137" width="42" height="51" rx="10"></rect>
+                    <rect x="361" y="137" width="42" height="51" rx="10"></rect>
+                    <rect x="405" y="139" width="41" height="49" rx="10"></rect>
+                    <rect x="448" y="144" width="38" height="44" rx="9"></rect>
+                    <rect x="488" y="152" width="32" height="36" rx="8"></rect>
+                  </g>
+
+                  <!-- Lower Aligned Luminous Teeth -->
+                  <g fill="#B9DEFF" stroke="#1579E6" stroke-opacity="0.35" stroke-width="1.3">
+                    <rect x="224" y="192" width="32" height="28" rx="7"></rect>
+                    <rect x="258" y="193" width="32" height="31" rx="7"></rect>
+                    <rect x="292" y="194" width="32" height="32" rx="7"></rect>
+                    <rect x="326" y="194" width="33" height="32" rx="7"></rect>
+                    <rect x="361" y="194" width="33" height="32" rx="7"></rect>
+                    <rect x="396" y="194" width="32" height="32" rx="7"></rect>
+                    <rect x="430" y="193" width="32" height="31" rx="7"></rect>
+                    <rect x="464" y="192" width="32" height="28" rx="7"></rect>
+                  </g>
+
+                  <!-- Luminous Lip Contour -->
+                  <path d="M150 176C220 108 500 108 570 176C504 266 216 266 150 176Z" stroke="#EAF6FF" stroke-opacity="0.7" stroke-width="2.5" fill="none"></path>
+                  <path d="M168 176C228 118 492 118 552 176" stroke="#5BAFF9" stroke-width="3" fill="none"></path>
+
+                  <!-- Sparkle Luster Highlights -->
+                  <path d="M440 108L443.5 119.5L455 123L443.5 126.5L440 138L436.5 126.5L425 123L436.5 119.5L440 108Z" fill="#EAF6FF"></path>
+                  <path d="M276 106L278.5 114.5L287 117L278.5 119.5L276 128L273.5 119.5L265 117L273.5 114.5L276 106Z" fill="#5BAFF9"></path>
+                  <path d="M510 228L512.5 235.5L520 238L512.5 240.5L510 248L507.5 240.5L500 238L507.5 235.5L510 228Z" fill="#EAF6FF"></path>
+                </svg>
+              </div>
+
+              <!-- BEFORE Layer (Clipped dynamically from left edge by --ba-pos) -->
+              <div id="ba-before-wrap" class="ba-layer ba-layer--before">
+                <svg class="ba-svg" viewBox="0 0 720 360" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Uneven misaligned smile before dental treatment" data-i18n-aria="ba_before_aria">
+                  <defs>
+                    <linearGradient id="beforeBackdrop" x1="0" y1="0" x2="720" y2="360" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#0A1F44"></stop>
+                      <stop offset="100%" stop-color="#0D3E7C"></stop>
+                    </linearGradient>
+                    <linearGradient id="beforeEnamel" x1="360" y1="120" x2="360" y2="245" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#B9DEFF" stop-opacity="0.72"></stop>
+                      <stop offset="100%" stop-color="#5BAFF9" stop-opacity="0.48"></stop>
+                    </linearGradient>
+                  </defs>
+                  <rect width="720" height="360" fill="url(#beforeBackdrop)"></rect>
+
+                  <!-- Alignment Target Reference Lines -->
+                  <line x1="360" y1="24" x2="360" y2="336" stroke="#B9DEFF" stroke-opacity="0.2" stroke-dasharray="4 6"></line>
+                  <line x1="90" y1="180" x2="630" y2="180" stroke="#B9DEFF" stroke-opacity="0.16" stroke-dasharray="4 6"></line>
+
+                  <!-- Identical Mouth Cavity Frame -->
+                  <path d="M168 176C228 118 492 118 552 176C492 254 228 254 168 176Z" fill="#0A1F44" stroke="#5BAFF9" stroke-opacity="0.35" stroke-width="2"></path>
+
+                  <!-- Gum Line -->
+                  <path d="M188 168C250 130 470 130 532 168" stroke="#0D3E7C" stroke-width="10" stroke-linecap="round"></path>
+
+                  <!-- Upper Teeth Before: Noticeable tilts, spacing gap, uneven edges, muted enamel tone -->
+                  <g fill="url(#beforeEnamel)" stroke="#0A1F44" stroke-opacity="0.55" stroke-width="1.6">
+                    <rect x="198" y="154" width="31" height="34" rx="7" transform="rotate(-4 213 171)"></rect>
+                    <rect x="233" y="147" width="37" height="41" rx="8" transform="rotate(6 251 167)"></rect>
+                    <rect x="276" y="141" width="38" height="47" rx="8" transform="rotate(-7 295 164)"></rect>
+                    <rect x="313" y="139" width="40" height="50" rx="9" transform="rotate(-3 333 164)"></rect>
+                    <!-- Subtle central diastema gap around x=353..367 -->
+                    <rect x="367" y="138" width="40" height="52" rx="9" transform="rotate(4 387 164)"></rect>
+                    <rect x="409" y="142" width="38" height="45" rx="8" transform="rotate(8 428 164)"></rect>
+                    <rect x="451" y="148" width="36" height="40" rx="8" transform="rotate(-5 469 168)"></rect>
+                    <rect x="489" y="155" width="31" height="33" rx="7" transform="rotate(5 504 171)"></rect>
+                  </g>
+
+                  <!-- Lower Teeth Before: Crowded and tilted -->
+                  <g fill="#5BAFF9" fill-opacity="0.45" stroke="#0A1F44" stroke-opacity="0.55" stroke-width="1.4">
+                    <rect x="223" y="194" width="31" height="26" rx="6" transform="rotate(-5 238 207)"></rect>
+                    <rect x="257" y="192" width="31" height="31" rx="6" transform="rotate(7 272 207)"></rect>
+                    <rect x="292" y="196" width="31" height="29" rx="6" transform="rotate(-6 307 210)"></rect>
+                    <rect x="325" y="192" width="32" height="33" rx="6" transform="rotate(5 341 208)"></rect>
+                    <rect x="363" y="195" width="32" height="30" rx="6" transform="rotate(-6 379 210)"></rect>
+                    <rect x="398" y="193" width="31" height="31" rx="6" transform="rotate(6 413 208)"></rect>
+                    <rect x="432" y="195" width="31" height="28" rx="6" transform="rotate(-4 447 209)"></rect>
+                    <rect x="466" y="194" width="30" height="26" rx="6" transform="rotate(5 481 207)"></rect>
+                  </g>
+
+                  <!-- Identical Lip Contour for Seamless Split -->
+                  <path d="M150 176C220 108 500 108 570 176C504 266 216 266 150 176Z" stroke="#B9DEFF" stroke-opacity="0.48" stroke-width="2.5" fill="none"></path>
+                  <path d="M168 176C228 118 492 118 552 176" stroke="#5BAFF9" stroke-opacity="0.45" stroke-width="3" fill="none"></path>
+
+                  <!-- Digital Alignment Target Dots -->
+                  <path d="M240 189C300 197 420 197 480 189" stroke="#5BAFF9" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="5 5" fill="none"></path>
+                </svg>
+              </div>
+
+              <!-- Draggable Divider & Handle -->
+              <div id="ba-divider" class="ba-divider" aria-hidden="true">
+                <div class="ba-handle">
+                  <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="8 7 3 12 8 17"></polyline>
+                    <polyline points="16 7 21 12 16 17"></polyline>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                  </svg>
+                </div>
+              </div>
+
+              <span class="ba-pill ba-pill--before" data-i18n="ba_before">Before</span>
+              <span class="ba-pill ba-pill--after" data-i18n="ba_after">After</span>
+
+              <!-- Accessible Native Range Control Overlay for Keyboard + Pointer -->
+              <input id="ba-range" class="ba-range" type="range" min="8" max="92" value="50" aria-label="Before and after smile comparison slider" data-i18n-aria="ba_range_aria">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           6. DOCTORS SECTION (Dark Navy — 3 Cards with Hover Reveal)
+           ================================================================ -->
+      <section id="doctors" class="doctors-section">
+        <div class="doctors-orb" aria-hidden="true"></div>
+
+        <div class="container section-stack">
+          <div class="section-header-row reveal">
+            <div class="section-heading-group">
+              <span class="eyebrow eyebrow--dark" data-i18n="docs_eyebrow">Our Specialists</span>
+              <h2 class="section-title section-title--dark" data-i18n="docs_title">Caring Experts You Can Trust</h2>
+            </div>
+
+            <a href="#booking" class="section-link section-link--dark">
+              <span data-i18n="docs_view_all">Meet All Doctors</span>
+              <svg class="icon-md icon-arrow icon-flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+
+          <div class="doctors-grid">
+            <!-- Doctor 1 -->
+            <article class="doctor-card reveal" data-reveal-delay="0" tabindex="0">
+              <div class="doctor-media">
+                <!-- Inline SVG Portrait 1: Dr. Sarah Al-Mansoor -->
+                <svg class="doctor-avatar-svg" viewBox="0 0 360 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Portrait illustration of Dr. Sarah Al-Mansoor" data-i18n-aria="doc1_aria">
+                  <defs>
+                    <linearGradient id="doc1Bg" x1="0" y1="0" x2="360" y2="300" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#0D3E7C"></stop>
+                      <stop offset="100%" stop-color="#0A1F44"></stop>
+                    </linearGradient>
+                  </defs>
+                  <rect width="360" height="300" fill="url(#doc1Bg)"></rect>
+                  <circle cx="180" cy="130" r="96" fill="#1579E6" fill-opacity="0.22"></circle>
+                  <!-- Headscarf / Hair Silhouette -->
+                  <path d="M122 136C122 92 146 66 180 66C214 66 238 92 238 136V192H122V136Z" fill="#0A1F44" stroke="#5BAFF9" stroke-opacity="0.5" stroke-width="2"></path>
+                  <!-- Face -->
+                  <path d="M145 126C145 104 160 90 180 90C200 90 215 104 215 126V140C215 162 199 178 180 178C161 178 145 162 145 140V126Z" fill="#EAF6FF"></path>
+                  <!-- Gentle Smile & Eyes -->
+                  <circle cx="166" cy="130" r="3.2" fill="#0A1F44"></circle>
+                  <circle cx="194" cy="130" r="3.2" fill="#0A1F44"></circle>
+                  <path d="M167 148C172 155 188 155 193 148" stroke="#1579E6" stroke-width="3" stroke-linecap="round" fill="none"></path>
+                  <!-- Lab Coat & Stethoscope -->
+                  <path d="M90 300C96 226 132 196 180 196C228 196 264 226 270 300H90Z" fill="#EAF6FF"></path>
+                  <path d="M150 198L180 248L210 198" fill="#B9DEFF"></path>
+                  <path d="M142 204C142 238 158 258 180 258C202 258 218 238 218 204" stroke="#1579E6" stroke-width="4" stroke-linecap="round" fill="none"></path>
+                  <circle cx="180" cy="264" r="7" fill="#5BAFF9" stroke="#0A1F44" stroke-width="2"></circle>
+                </svg>
+              </div>
+
+              <div class="doctor-info">
+                <div class="doctor-info-top">
+                  <h3 class="doctor-name" data-i18n="doc1_name">Dr. Sarah Al-Mansoor</h3>
+                  <button type="button" class="doctor-toggle-btn" aria-expanded="false" aria-label="Toggle doctor details" data-i18n-aria="doc_details_aria">
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                  </button>
+                </div>
+                <p class="doctor-role" data-i18n="doc1_role">Cosmetic &amp; Restorative Dentist</p>
+              </div>
+
+              <!-- Hover / Tap Reveal Details -->
+              <div class="doctor-reveal">
+                <div class="doctor-reveal-meta">
+                  <span class="doctor-exp-pill" data-i18n="doc1_exp">12 Years Exp.</span>
+                  <span class="doctor-langs">EN / AR</span>
+                </div>
+                <p class="doctor-bio" data-i18n="doc1_bio">
+                  BDS, MSc Aesthetic Dentistry. Specializes in natural-looking porcelain veneers, LED whitening, and minimally invasive restorations.
+                </p>
+                <a href="#booking" class="btn-cta btn-doc-book" data-book-service="Whitening" data-book-doctor="sarah" data-i18n="doc_book">Book Consultation</a>
+              </div>
+            </article>
+
+            <!-- Doctor 2 -->
+            <article class="doctor-card reveal" data-reveal-delay="100" tabindex="0">
+              <div class="doctor-media">
+                <!-- Inline SVG Portrait 2: Dr. Omar Haddad -->
+                <svg class="doctor-avatar-svg" viewBox="0 0 360 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Portrait illustration of Dr. Omar Haddad" data-i18n-aria="doc2_aria">
+                  <defs>
+                    <linearGradient id="doc2Bg" x1="0" y1="0" x2="360" y2="300" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#0D3E7C"></stop>
+                      <stop offset="100%" stop-color="#0A1F44"></stop>
+                    </linearGradient>
+                  </defs>
+                  <rect width="360" height="300" fill="url(#doc2Bg)"></rect>
+                  <circle cx="180" cy="130" r="96" fill="#5BAFF9" fill-opacity="0.18"></circle>
+                  <!-- Hair -->
+                  <path d="M138 118C136 86 154 68 180 68C208 68 224 86 222 118C214 102 198 96 180 96C162 96 146 102 138 118Z" fill="#0A1F44" stroke="#5BAFF9" stroke-opacity="0.4" stroke-width="1.5"></path>
+                  <!-- Face -->
+                  <path d="M144 122C144 100 160 88 180 88C200 88 216 100 216 122V142C216 164 200 180 180 180C160 180 144 164 144 142V122Z" fill="#EAF6FF"></path>
+                  <!-- Modern Glasses -->
+                  <rect x="152" y="122" width="22" height="15" rx="5" fill="#B9DEFF" fill-opacity="0.45" stroke="#0D3E7C" stroke-width="2.4"></rect>
+                  <rect x="186" y="122" width="22" height="15" rx="5" fill="#B9DEFF" fill-opacity="0.45" stroke="#0D3E7C" stroke-width="2.4"></rect>
+                  <line x1="174" y1="129" x2="186" y2="129" stroke="#0D3E7C" stroke-width="2.4"></line>
+                  <circle cx="163" cy="129.5" r="2.6" fill="#0A1F44"></circle>
+                  <circle cx="197" cy="129.5" r="2.6" fill="#0A1F44"></circle>
+                  <!-- Smile -->
+                  <path d="M167 151C173 158 187 158 193 151" stroke="#1579E6" stroke-width="3" stroke-linecap="round" fill="none"></path>
+                  <!-- Scrubs & Coat -->
+                  <path d="M90 300C96 224 132 196 180 196C228 196 264 224 270 300H90Z" fill="#EAF6FF"></path>
+                  <path d="M150 198L180 248L210 198" fill="#1579E6"></path>
+                  <path d="M164 198L180 226L196 198" fill="#0D3E7C"></path>
+                  <rect x="206" y="246" width="26" height="10" rx="4" fill="#5BAFF9"></rect>
+                </svg>
+              </div>
+
+              <div class="doctor-info">
+                <div class="doctor-info-top">
+                  <h3 class="doctor-name" data-i18n="doc2_name">Dr. Omar Haddad</h3>
+                  <button type="button" class="doctor-toggle-btn" aria-expanded="false" aria-label="Toggle doctor details" data-i18n-aria="doc_details_aria">
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                  </button>
+                </div>
+                <p class="doctor-role" data-i18n="doc2_role">Orthodontist &amp; Aligners Specialist</p>
+              </div>
+
+              <!-- Hover / Tap Reveal Details -->
+              <div class="doctor-reveal">
+                <div class="doctor-reveal-meta">
+                  <span class="doctor-exp-pill" data-i18n="doc2_exp">14 Years Exp.</span>
+                  <span class="doctor-langs">EN / AR</span>
+                </div>
+                <p class="doctor-bio" data-i18n="doc2_bio">
+                  Fellow in Orthodontics. Designs 3D digital clear aligner plans for teens and adults seeking discreet, predictable bite harmony.
+                </p>
+                <a href="#booking" class="btn-cta btn-doc-book" data-book-service="Aligners" data-book-doctor="omar" data-i18n="doc_book">Book Consultation</a>
+              </div>
+            </article>
+
+            <!-- Doctor 3 -->
+            <article class="doctor-card reveal" data-reveal-delay="200" tabindex="0">
+              <div class="doctor-media">
+                <!-- Inline SVG Portrait 3: Dr. Leila Farouk -->
+                <svg class="doctor-avatar-svg" viewBox="0 0 360 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Portrait illustration of Dr. Leila Farouk" data-i18n-aria="doc3_aria">
+                  <defs>
+                    <linearGradient id="doc3Bg" x1="0" y1="0" x2="360" y2="300" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#0D3E7C"></stop>
+                      <stop offset="100%" stop-color="#0A1F44"></stop>
+                    </linearGradient>
+                  </defs>
+                  <rect width="360" height="300" fill="url(#doc3Bg)"></rect>
+                  <circle cx="180" cy="130" r="96" fill="#1579E6" fill-opacity="0.24"></circle>
+                  <!-- Hair Waves -->
+                  <path d="M126 146C124 94 148 66 180 66C212 66 236 94 234 146C233 166 226 184 218 190H142C134 184 127 166 126 146Z" fill="#0A1F44" stroke="#5BAFF9" stroke-opacity="0.45" stroke-width="1.5"></path>
+                  <!-- Face -->
+                  <path d="M145 124C145 102 160 88 180 88C200 88 215 102 215 124V140C215 162 200 178 180 178C160 178 145 162 145 140V124Z" fill="#EAF6FF"></path>
+                  <path d="M145 118C158 102 202 102 215 118C205 94 192 86 180 86C168 86 155 94 145 118Z" fill="#0A1F44"></path>
+                  <circle cx="166" cy="131" r="3" fill="#0A1F44"></circle>
+                  <circle cx="194" cy="131" r="3" fill="#0A1F44"></circle>
+                  <path d="M166 148C172 156 188 156 194 148" stroke="#1579E6" stroke-width="3" stroke-linecap="round" fill="none"></path>
+                  <!-- Coat & Star Pin -->
+                  <path d="M90 300C96 224 132 196 180 196C228 196 264 224 270 300H90Z" fill="#EAF6FF"></path>
+                  <path d="M150 198L180 246L210 198" fill="#5BAFF9" fill-opacity="0.4"></path>
+                  <path d="M214 238L216.5 245.5L224 248L216.5 250.5L214 258L211.5 250.5L204 248L211.5 245.5L214 238Z" fill="#1579E6"></path>
+                </svg>
+              </div>
+
+              <div class="doctor-info">
+                <div class="doctor-info-top">
+                  <h3 class="doctor-name" data-i18n="doc3_name">Dr. Leila Farouk</h3>
+                  <button type="button" class="doctor-toggle-btn" aria-expanded="false" aria-label="Toggle doctor details" data-i18n-aria="doc_details_aria">
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                  </button>
+                </div>
+                <p class="doctor-role" data-i18n="doc3_role">Pediatric &amp; Preventive Dentist</p>
+              </div>
+
+              <!-- Hover / Tap Reveal Details -->
+              <div class="doctor-reveal">
+                <div class="doctor-reveal-meta">
+                  <span class="doctor-exp-pill" data-i18n="doc3_exp">9 Years Exp.</span>
+                  <span class="doctor-langs">EN / AR</span>
+                </div>
+                <p class="doctor-bio" data-i18n="doc3_bio">
+                  MSc Pediatric Dentistry. Creates fear-free first dental memories for children with gentle preventive care and parent coaching.
+                </p>
+                <a href="#booking" class="btn-cta btn-doc-book" data-book-service="Kids Dentistry" data-book-doctor="leila" data-i18n="doc_book">Book Consultation</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           7. TESTIMONIALS CAROUSEL (Ice Blue — Autoplay, Swipe, Dots)
+           ================================================================ -->
+      <section id="testimonials" class="testimonials-section">
+        <div class="container container--narrow section-stack--tight">
+          <div class="testimonials-header reveal">
+            <span class="eyebrow eyebrow--light" data-i18n="test_eyebrow">Patient Stories</span>
+            <h2 class="section-title section-title--light" data-i18n="test_title">Words From Happy Smiles</h2>
+          </div>
+
+          <div id="testimonial-card" class="testimonial-card reveal" data-reveal-delay="100" role="region" aria-roledescription="carousel" aria-label="Patient testimonials" data-i18n-aria="test_carousel_aria">
+            <div class="testimonial-top">
+              <div class="stars-row" aria-label="5 out of 5 stars" data-i18n-aria="stars_aria">
+                <svg class="icon-star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9L12 2.5z"></path></svg>
+                <svg class="icon-star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9L12 2.5z"></path></svg>
+                <svg class="icon-star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9L12 2.5z"></path></svg>
+                <svg class="icon-star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9L12 2.5z"></path></svg>
+                <svg class="icon-star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9L12 2.5z"></path></svg>
+              </div>
+
+              <div class="carousel-controls">
+                <button id="prev-testimonial" type="button" class="carousel-btn" aria-label="Previous testimonial" data-i18n-aria="prev_test_aria">
+                  <svg class="icon-md icon-flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                  </svg>
+                </button>
+                <button id="next-testimonial" type="button" class="carousel-btn" aria-label="Next testimonial" data-i18n-aria="next_test_aria">
+                  <svg class="icon-md icon-flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div id="testimonial-stage" class="testimonial-stage">
+              <blockquote id="testimonial-quote" class="testimonial-quote" aria-live="polite">
+                &ldquo;I used to dread dental visits, but Smile feels more like a calm wellness lounge. Dr. Sarah explained every step of my whitening session and I felt zero sensitivity.&rdquo;
+              </blockquote>
+
+              <div class="testimonial-footer">
+                <div>
+                  <p id="testimonial-author" class="testimonial-author">Nadia Kareem</p>
+                  <p id="testimonial-service" class="testimonial-service">LED Whitening Patient</p>
+                </div>
+
+                <div id="testimonial-dots" class="carousel-dots" role="tablist" aria-label="Choose a patient story" data-i18n-aria="dots_aria">
+                  <button type="button" class="carousel-dot is-active" data-slide="0" role="tab" aria-selected="true" aria-label="Testimonial 1"></button>
+                  <button type="button" class="carousel-dot" data-slide="1" role="tab" aria-selected="false" aria-label="Testimonial 2"></button>
+                  <button type="button" class="carousel-dot" data-slide="2" role="tab" aria-selected="false" aria-label="Testimonial 3"></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           8. APPOINTMENT FORM SECTION (Ice Blue Card + Validation + Success)
+           ================================================================ -->
+      <section id="booking" class="booking-section">
+        <div class="container container--narrow">
+          <div class="booking-panel reveal">
+            <div class="booking-grid">
+              <div class="booking-copy">
+                <span class="eyebrow eyebrow--light" data-i18n="form_eyebrow">Quick Booking</span>
+                <h2 class="booking-title" data-i18n="form_title">Ready for a Brighter Smile?</h2>
+                <p class="section-desc" data-i18n="form_desc">
+                  Leave your details and our care coordinator will confirm your preferred slot within 15 minutes.
+                </p>
+
+                <ul class="booking-perks">
+                  <li>
+                    <svg class="icon-sm icon-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                    <span data-i18n="form_perk1">Free digital smile consultation</span>
+                  </li>
+                  <li>
+                    <svg class="icon-sm icon-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                    <span data-i18n="form_perk2">Zero-fee rescheduling anytime</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="booking-form-wrap">
+                <form id="home-booking-form" class="booking-form" novalidate>
+                  <div class="field-group">
+                    <label for="booking-name" class="field-label" data-i18n="form_name">Full Name</label>
+                    <input id="booking-name" name="name" type="text" autocomplete="name" required placeholder="Layla Mansour" data-i18n-placeholder="form_name_ph" aria-describedby="error-name">
+                    <p id="error-name" class="field-error" role="alert" hidden></p>
+                  </div>
+
+                  <div class="field-group">
+                    <label for="booking-phone" class="field-label" data-i18n="form_phone">Phone Number</label>
+                    <input id="booking-phone" name="phone" type="tel" autocomplete="tel" required placeholder="+971 50 123 4567" data-i18n-placeholder="form_phone_ph" aria-describedby="error-phone">
+                    <p id="error-phone" class="field-error" role="alert" hidden></p>
+                  </div>
+
+                  <div class="field-group">
+                    <label for="booking-service" class="field-label" data-i18n="form_service">Service</label>
+                    <select id="booking-service" name="service" required aria-describedby="error-service">
+                      <option value="Whitening" data-i18n="opt_whitening">Whitening</option>
+                      <option value="Implants" data-i18n="opt_implants">Implants</option>
+                      <option value="Aligners" data-i18n="opt_aligners">Aligners</option>
+                      <option value="Root Canal" data-i18n="opt_rootcanal">Root Canal</option>
+                      <option value="Cleaning" data-i18n="opt_cleaning">Cleaning</option>
+                      <option value="Kids Dentistry" data-i18n="opt_kids">Kids Dentistry</option>
+                    </select>
+                    <p id="error-service" class="field-error" role="alert" hidden></p>
+                  </div>
+
+                  <div class="field-group">
+                    <label for="booking-doctor" class="field-label" data-i18n="form_doctor">Preferred Doctor</label>
+                    <select id="booking-doctor" name="doctor" required>
+                      <option value="sarah" data-i18n="doc1_name">Dr. Sarah Al-Mansoor</option>
+                      <option value="omar" data-i18n="doc2_name">Dr. Omar Haddad</option>
+                      <option value="leila" data-i18n="doc3_name">Dr. Leila Farouk</option>
+                    </select>
+                  </div>
+
+                  <div class="field-group field-group--full">
+                    <div class="field-label-row">
+                      <label for="booking-date" class="field-label" data-i18n="form_date">Day &amp; Preferred Date</label>
+                      <span id="booking-day-badge" class="day-badge" aria-live="polite"></span>
+                    </div>
+                    <input id="booking-date" name="date" type="date" required aria-describedby="error-date">
+                    <p id="error-date" class="field-error" role="alert" hidden></p>
+                  </div>
+
+                  <div class="field-group field-group--full">
+                    <div class="field-label-row">
+                      <span class="field-label" id="slots-heading" data-i18n="form_time">Appointment Time</span>
+                      <div class="slots-legend" aria-hidden="true">
+                        <span class="legend-item"><span class="legend-dot legend-dot--open"></span><span data-i18n="slot_available">Available</span></span>
+                        <span class="legend-item"><span class="legend-dot legend-dot--booked"></span><span data-i18n="slot_booked">Booked</span></span>
+                      </div>
+                    </div>
+                    <div id="booking-slots" class="slots-grid" role="radiogroup" aria-labelledby="slots-heading" aria-describedby="error-time"></div>
+                    <p id="error-time" class="field-error field-error--conflict" role="alert" hidden></p>
+                  </div>
+
+                  <p id="booking-server-error" class="field-error field-group--full" role="alert" hidden></p>
+
+                  <div class="form-actions">
+                    <button id="booking-submit-btn" type="submit" class="btn-cta btn-submit" data-i18n="form_submit">Book Appointment</button>
+                  </div>
+                </form>
+
+                <!-- Animated Success Message -->
+                <div id="booking-success" class="booking-success" role="status" aria-live="polite" hidden>
+                  <div class="success-icon-wrap" aria-hidden="true">
+                    <svg class="success-check-svg" viewBox="0 0 52 52" fill="none">
+                      <circle class="success-circle" cx="26" cy="26" r="23" stroke="#1579E6" stroke-width="3"></circle>
+                      <path class="success-tick" d="M15 26.5L22.5 34L37 19" stroke="#0A1F44" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                  </div>
+                  <h3 class="success-title" data-i18n="form_success_title">Appointment Confirmed!</h3>
+                  <p id="booking-success-detail" class="success-detail"></p>
+                  <p class="success-notify-note" data-i18n="form_doctor_notified">An instant notification with your booking details has been sent to the doctor.</p>
+                  <div class="success-actions">
+                    <button id="booking-reset-btn" type="button" class="btn-secondary btn-reset" data-i18n="form_another">Book Another Visit</button>
+                    <a href="/doctor" class="btn-cta btn-portal-link" data-i18n="view_doctor_portal">Doctor Portal</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================================================================
+         9. DARK FOOTER (Hours, Location Placeholder, Social Icons)
+         ================================================================ -->
+    <footer id="contact" class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand-col reveal" data-reveal-delay="0">
+          <a href="#hero" class="brand-link" aria-label="Smile Home" data-i18n-aria="brand_aria">
+            <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <rect width="36" height="36" rx="12" fill="#0D3E7C"></rect>
+              <path d="M10 19.5C12.2 23.5 23.8 23.5 26 19.5" stroke="#5BAFF9" stroke-width="2.8" stroke-linecap="round"></path>
+              <circle cx="13" cy="14" r="1.6" fill="#EAF6FF"></circle>
+              <circle cx="23" cy="14" r="1.6" fill="#EAF6FF"></circle>
+            </svg>
+            <span class="brand-wordmark">Smile</span>
+          </a>
+          <p class="footer-tagline" data-i18n="footer_tag">
+            Modern dental care in a calm, comfortable space.
+          </p>
+        </div>
+
+        <div class="footer-col reveal" data-reveal-delay="80">
+          <h3 class="footer-heading" data-i18n="footer_hours_title">Working Hours</h3>
+          <p class="footer-text" data-i18n="footer_hours_1">Sat &ndash; Thu: 9:00 AM &ndash; 9:00 PM</p>
+          <p class="footer-text" data-i18n="footer_hours_2">Fri: 2:00 PM &ndash; 8:00 PM</p>
+        </div>
+
+        <div class="footer-col reveal" data-reveal-delay="160">
+          <h3 class="footer-heading" data-i18n="footer_loc_title">Location &amp; Social</h3>
+          <p class="footer-text" data-i18n="footer_loc">Al Wasl Boulevard, Building 4, Suite 202</p>
+          <p class="footer-text footer-phone" dir="ltr">+971 50 123 4567</p>
+
+          <div class="social-links">
+            <a href="#contact" class="social-btn" aria-label="Instagram">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+              </svg>
+            </a>
+            <a href="#contact" class="social-btn" aria-label="X">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path>
+              </svg>
+            </a>
+            <a href="tel:+971501234567" class="social-btn" aria-label="Call clinic" data-i18n-aria="footer_phone_aria">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p class="footer-copy" data-i18n="footer_copy">&copy; 2026 Smile Dental Clinic. All rights reserved.</p>
+        <a href="/doctor" class="footer-portal-link" data-i18n="footer_doctor_portal">Doctor Notifications Portal</a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Floating WhatsApp Quick-Chat Button (Placeholder Number: 971501234567) -->
+  <a
+    id="whatsapp-float"
+    class="whatsapp-float"
+    href="https://wa.me/971501234567?text=Hello%20Smile%20Dental%20Clinic%2C%20I%20would%20like%20to%20book%20an%20appointment."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with Smile on WhatsApp"
+    data-i18n-aria="whatsapp_aria"
+  >
+    <span class="whatsapp-pulse" aria-hidden="true"></span>
+    <svg class="whatsapp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+      <path d="M9.6 8.8c.2-.4.4-.4.7-.4h.6c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4 0 .6l-.4.5c-.1.2-.2.3 0 .6.4.8 1.2 1.6 2.1 2.1.2.1.4.1.6 0l.6-.5c.2-.1.4-.1.6 0l1.6.8c.3.1.4.3.4.5v.6c0 .5-.4 1-.9 1.2-.8.3-2 .2-3.4-.5-1.7-.9-3.2-2.4-4.1-4.1-.7-1.4-.8-2.6-.5-3.4.1-.1.2-.2.3-.2z" fill="currentColor" stroke="none"></path>
+    </svg>
+    <span class="whatsapp-tooltip" data-i18n="whatsapp_tooltip">WhatsApp</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

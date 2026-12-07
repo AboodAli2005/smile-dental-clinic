@@ -1,0 +1,279 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctors — Smile Dental Clinic</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#0A1F44',
+        'dark-blue': '#0D3E7C',
+        'primary-blue': '#1579E6',
+        'light-blue': '#5BAFF9',
+        'soft-blue': '#B9DEFF',
+        'ice-blue': '#EAF6FF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'hero-float': '4000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'hero-float': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'hero-float': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=Cairo:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    html[dir="rtl"] body, html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3, html[dir="rtl"] p, html[dir="rtl"] span, html[dir="rtl"] a, html[dir="rtl"] button {
+      font-family: 'Cairo', 'Poppins', 'Inter', sans-serif;
+    }
+    .brand-wordmark { font-family: 'Poppins', sans-serif !important; direction: ltr; unicode-bidi: isolate; }
+  </style>
+</head>
+<body class="bg-ice-blue text-deep-navy font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Navbar (Shared Shell) -->
+    <header class="sticky top-0 z-50 bg-deep-navy/90 backdrop-blur-md border-b border-dark-blue">
+      <div class="max-w-7xl mx-auto px-gutter-lg h-20 flex items-center justify-between gap-6">
+        <a href="../home-desktop/HomeDesktop.html" class="flex items-center gap-2.5" aria-label="Smile Home">
+          <svg class="w-9 h-9 text-light-blue shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="12" fill="#0D3E7C"></rect>
+            <path d="M10 19.5C12.2 23.5 23.8 23.5 26 19.5" stroke="#5BAFF9" stroke-width="2.8" stroke-linecap="round"></path>
+            <circle cx="13" cy="14" r="1.6" fill="#EAF6FF"></circle>
+            <circle cx="23" cy="14" r="1.6" fill="#EAF6FF"></circle>
+          </svg>
+          <span class="brand-wordmark font-headline text-title-lg font-bold text-ice-blue tracking-tight">Smile</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-8" aria-label="Primary Navigation">
+          <a href="../home-desktop/HomeDesktop.html" class="font-headline text-label-lg text-ice-blue hover:text-light-blue transition-colors" data-i18n="nav_home" data-design-text-token="label-lg">Home</a>
+          <a href="../services-desktop/ServicesDesktop.html" class="font-headline text-label-lg text-ice-blue hover:text-light-blue transition-colors" data-i18n="nav_services" data-design-text-token="label-lg">Services</a>
+          <a href="DoctorsDesktop.html" class="font-headline text-label-lg text-light-blue" data-i18n="nav_doctors" data-design-text-token="label-lg">Doctors</a>
+          <a href="#contact" class="font-headline text-label-lg text-ice-blue hover:text-light-blue transition-colors" data-i18n="nav_contact" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <button id="lang-toggle" type="button" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-dark-blue border border-light-blue/40 text-ice-blue font-headline text-label-lg hover:bg-primary-blue/30 transition-colors" aria-label="Toggle language">
+            <span class="material-symbols-outlined text-title-md text-light-blue" aria-hidden="true">translate</span>
+            <span id="lang-label" data-design-text-token="label-lg">AR</span>
+          </button>
+          <a href="../book-appointment-desktop/BookAppointmentDesktop.html" data-component-id="button-nav" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-full bg-gradient-to-r from-primary-blue to-light-blue text-deep-navy font-headline shadow-lg shadow-primary-blue/25 hover:opacity-95 transition-opacity">
+            <span data-design-text-token="label-lg" class="font-headline text-label-lg" data-i18n="nav_book">Book Now</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Dark Navy Header -->
+      <section class="relative overflow-hidden bg-deep-navy text-ice-blue py-16">
+        <div class="pointer-events-none absolute -top-20 left-16 w-80 h-80 rounded-full bg-light-blue/20 blur-3xl"></div>
+        <div class="relative max-w-7xl mx-auto px-gutter-lg flex flex-col gap-4">
+          <span class="font-headline text-label-lg text-light-blue" data-i18n="doc_page_eyebrow" data-design-text-token="label-lg">Our Medical Team</span>
+          <h1 class="font-headline text-display-lg text-ice-blue" data-i18n="doc_page_title" data-design-text-token="display-lg">Meet Our Specialists</h1>
+          <p class="font-body text-body-lg text-soft-blue max-w-2xl" data-i18n="doc_page_sub" data-design-text-token="body-lg">
+            Board-certified clinicians dedicated to gentle communication, bilingual care, and lasting dental health.
+          </p>
+        </div>
+      </section>
+
+      <!-- Doctors Grid -->
+      <section class="bg-ice-blue py-section">
+        <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+
+          <article class="rounded-2xl bg-ice-blue border border-soft-blue overflow-hidden shadow-xl shadow-deep-navy/5 flex flex-col justify-between">
+            <div>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDLXFmhEPWno5h1B6XPe_K2Q8GbrJ3C_3unVbMwE_asSS-dMoRNgM-gh6NAbNrmhvJ5_fBGbP1w-hOm5LUTg4YAlMVky5qG0ol17oPYI-uz_F6mAHMRtPTpya_XvB7GYLVCoPOZSHAXs4IjswYr2osPVeL0GuMYxPHXKzFigCO3AWJtcZOSpbJHL97wxkqlkb8p19UVM7_nBB6TqWovh6R_IlwwpBtambs27vHKImazcgaABQ" alt="Dr. Sarah Al-Mansoor" class="w-full h-80 object-cover object-top">
+              <div class="p-7 flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-3 py-1 rounded-full bg-soft-blue/60 font-headline text-label-sm text-deep-navy" data-i18n="d1_exp">12 Years Exp.</span>
+                  <span class="font-body text-label-sm text-dark-blue">EN / AR</span>
+                </div>
+                <h2 class="font-headline text-title-lg text-deep-navy" data-i18n="d1_name" data-design-text-token="title-lg">Dr. Sarah Al-Mansoor</h2>
+                <p class="font-headline text-label-lg text-dark-blue" data-i18n="d1_role" data-design-text-token="label-lg">Cosmetic &amp; Restorative Dentist</p>
+                <p class="font-body text-body-md text-dark-blue text-pretty" data-i18n="d1_bio" data-design-text-token="body-md">
+                  BDS, MSc Aesthetic Dentistry. Specializes in natural-looking porcelain veneers, LED whitening, and minimally invasive restorations.
+                </p>
+              </div>
+            </div>
+            <div class="px-7 pb-7">
+              <a href="../book-appointment-desktop/BookAppointmentDesktop.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-primary-blue to-light-blue text-deep-navy font-headline hover:opacity-95 transition-opacity">
+                <span class="font-headline text-label-lg" data-i18n="d_book" data-design-text-token="label-lg">Book Consultation</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="rounded-2xl bg-ice-blue border border-soft-blue overflow-hidden shadow-xl shadow-deep-navy/5 flex flex-col justify-between">
+            <div>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDFwAd4EYHP7i_OZ76GV7q2RELbCZAF9yX4xEkuJD_T0JkNDI4Y6_CWgHABGmxCavTvg2GrxQaenZiT7nR4JA5iXn6w_MDmZNqqcX8CDsGFtjhuhkDy6sNM8Kvf9Ss0-38tUZh3gqyDe8yNMAoIKT3OnKlLFTUiC_iaK7A9xrjGCkRD_COGPBxRv8ff16yT1_VqWTB6xePLQd6o_Tmk5L_bkiT1dxhqGV2kIdRIDj4Fnoux8BI" alt="Dr. Omar Haddad" class="w-full h-80 object-cover object-top">
+              <div class="p-7 flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-3 py-1 rounded-full bg-soft-blue/60 font-headline text-label-sm text-deep-navy" data-i18n="d2_exp">14 Years Exp.</span>
+                  <span class="font-body text-label-sm text-dark-blue">EN / AR</span>
+                </div>
+                <h2 class="font-headline text-title-lg text-deep-navy" data-i18n="d2_name" data-design-text-token="title-lg">Dr. Omar Haddad</h2>
+                <p class="font-headline text-label-lg text-dark-blue" data-i18n="d2_role" data-design-text-token="label-lg">Orthodontist &amp; Aligners Specialist</p>
+                <p class="font-body text-body-md text-dark-blue text-pretty" data-i18n="d2_bio" data-design-text-token="body-md">
+                  Fellow in Orthodontics. Designs 3D digital clear aligner plans for teens and adults seeking discreet, predictable bite harmony.
+                </p>
+              </div>
+            </div>
+            <div class="px-7 pb-7">
+              <a href="../book-appointment-desktop/BookAppointmentDesktop.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-primary-blue to-light-blue text-deep-navy font-headline hover:opacity-95 transition-opacity">
+                <span class="font-headline text-label-lg" data-i18n="d_book" data-design-text-token="label-lg">Book Consultation</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="rounded-2xl bg-ice-blue border border-soft-blue overflow-hidden shadow-xl shadow-deep-navy/5 flex flex-col justify-between">
+            <div>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD1KViaiWfxt90H61c9hxCZn3xLjf6dvguacq525u9SoTq8G4n_JeFAwN51d_2V9mtz7DDWSNiTZ_giqwZ3ckmcsfkob1KWca8xQYp2zXbuX6NqJnoXOP6MJfhvQELZE1OMElkNUWelqOnbF1ucguZqgJ19SjOdXlxCn9LtR-ru56Nu_xrBAZNSmzSj7Q33whoZ1F9ucspJgZm9XcVoGIfpNhwqNSll7OmkMRTDEOTQOAlCMw9l" alt="Dr. Leila Farouk" class="w-full h-80 object-cover object-top">
+              <div class="p-7 flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-3 py-1 rounded-full bg-soft-blue/60 font-headline text-label-sm text-deep-navy" data-i18n="d3_exp">9 Years Exp.</span>
+                  <span class="font-body text-label-sm text-dark-blue">EN / AR</span>
+                </div>
+                <h2 class="font-headline text-title-lg text-deep-navy" data-i18n="d3_name" data-design-text-token="title-lg">Dr. Leila Farouk</h2>
+                <p class="font-headline text-label-lg text-dark-blue" data-i18n="d3_role" data-design-text-token="label-lg">Pediatric &amp; Preventive Dentist</p>
+                <p class="font-body text-body-md text-dark-blue text-pretty" data-i18n="d3_bio" data-design-text-token="body-md">
+                  MSc Pediatric Dentistry. Creates fear-free first dental memories for children with gentle preventive care and parent coaching.
+                </p>
+              </div>
+            </div>
+            <div class="px-7 pb-7">
+              <a href="../book-appointment-desktop/BookAppointmentDesktop.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-primary-blue to-light-blue text-deep-navy font-headline hover:opacity-95 transition-opacity">
+                <span class="font-headline text-label-lg" data-i18n="d_book" data-design-text-token="label-lg">Book Consultation</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+    </main>
+
+    <!-- Dark Footer (Shared Shell) -->
+    <footer id="contact" class="bg-deep-navy text-ice-blue border-t border-dark-blue py-14">
+      <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 md:grid-cols-12 gap-10">
+        <div class="md:col-span-4 flex flex-col gap-4">
+          <div class="flex items-center gap-2.5">
+            <svg class="w-9 h-9 text-light-blue shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <rect width="36" height="36" rx="12" fill="#0D3E7C"></rect>
+              <path d="M10 19.5C12.2 23.5 23.8 23.5 26 19.5" stroke="#5BAFF9" stroke-width="2.8" stroke-linecap="round"></path>
+              <circle cx="13" cy="14" r="1.6" fill="#EAF6FF"></circle>
+              <circle cx="23" cy="14" r="1.6" fill="#EAF6FF"></circle>
+            </svg>
+            <span class="brand-wordmark font-headline text-title-lg font-bold text-ice-blue">Smile</span>
+          </div>
+          <p class="font-body text-body-md text-soft-blue max-w-xs" data-i18n="footer_tag">Modern dental care in a calm, comfortable space.</p>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-2">
+          <h3 class="font-headline text-title-md text-ice-blue" data-i18n="footer_hours_title">Working Hours</h3>
+          <p class="font-body text-body-md text-soft-blue" data-i18n="footer_hours_1">Sat – Thu: 9:00 AM – 9:00 PM</p>
+          <p class="font-body text-body-md text-soft-blue" data-i18n="footer_hours_2">Fri: 2:00 PM – 8:00 PM</p>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-3">
+          <h3 class="font-headline text-title-md text-ice-blue" data-i18n="footer_loc_title">Location &amp; Social</h3>
+          <p class="font-body text-body-md text-soft-blue" data-i18n="footer_loc">Al Wasl Boulevard, Building 4, Suite 202</p>
+          <div class="flex items-center gap-3 pt-1">
+            <a href="#contact" aria-label="Instagram" class="w-10 h-10 rounded-full bg-dark-blue border border-light-blue/30 flex items-center justify-center text-ice-blue hover:bg-primary-blue/40 transition-colors">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1"></circle></svg>
+            </a>
+            <a href="#contact" aria-label="X" class="w-10 h-10 rounded-full bg-dark-blue border border-light-blue/30 flex items-center justify-center text-ice-blue hover:bg-primary-blue/40 transition-colors">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+            </a>
+            <a href="#contact" aria-label="Phone" class="w-10 h-10 rounded-full bg-dark-blue border border-light-blue/30 flex items-center justify-center text-ice-blue hover:bg-primary-blue/40 transition-colors">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var isAr = false;
+      var arDict = {
+        nav_home: 'الرئيسية', nav_services: 'الخدمات', nav_doctors: 'الأطباء', nav_contact: 'تواصل معنا', nav_book: 'احجز الآن',
+        doc_page_eyebrow: 'فريقنا الطبي', doc_page_title: 'تعرف على أطبائنا', doc_page_sub: 'أطباء معتمدون يجمعون بين التواصل اللطيف والرعاية ثنائية اللغة.',
+        d1_exp: '12 سنة خبرة', d1_name: 'د. سارة المنصور', d1_role: 'تجميل وترميم الأسنان', d1_bio: 'ماجستير طب الأسنان التجميلي. متخصصة في القشور الخزفية الطبيعية وتبييض الأسنان بالليزر.',
+        d2_exp: '14 سنة خبرة', d2_name: 'د. عمر حداد', d2_role: 'تقويم الأسنان والتقويم الشفاف', d2_bio: 'زمالة في تقويم الأسنان. يصمم خطط التقويم الشفاف ثلاثية الأبعاد للكبار واليافعين.',
+        d3_exp: '9 سنوات خبرة', d3_name: 'د. ليلى فاروق', d3_role: 'طب أسنان الأطفال والوقاية', d3_bio: 'ماجستير طب أسنان الأطفال. تمنح الأطفال تجربة هادئة وخالية من الخوف.',
+        d_book: 'احجز استشارة',
+        footer_tag: 'رعاية أسنان حديثة في مساحة هادئة ومريحة.', footer_hours_title: 'ساعات العمل',
+        footer_hours_1: 'السبت – الخميس: 9:00 صباحاً – 9:00 مساءً', footer_hours_2: 'الجمعة: 2:00 ظهراً – 8:00 مساءً',
+        footer_loc_title: 'الموقع والتواصل', footer_loc: 'بوليفارد الوصل، مبنى 4، جناح 202'
+      };
+      var enDict = {};
+      document.querySelectorAll('[data-i18n]').forEach(function (el) { enDict[el.getAttribute('data-i18n')] = el.textContent; });
+      document.getElementById('lang-toggle').addEventListener('click', function () {
+        isAr = !isAr;
+        document.documentElement.setAttribute('dir', isAr ? 'rtl' : 'ltr');
+        document.documentElement.setAttribute('lang', isAr ? 'ar' : 'en');
+        document.getElementById('lang-label').textContent = isAr ? 'EN' : 'AR';
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          var k = el.getAttribute('data-i18n');
+          el.textContent = isAr ? (arDict[k] || enDict[k]) : enDict[k];
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,5 @@
+stitch_smile_dental_clinic_website
+node_modules
+.env*
+.vercel
+scripts

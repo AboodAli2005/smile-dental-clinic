@@ -1,0 +1,398 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smile — Modern Dental Clinic (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#0A1F44',
+        'dark-blue': '#0D3E7C',
+        'primary-blue': '#1579E6',
+        'light-blue': '#5BAFF9',
+        'soft-blue': '#B9DEFF',
+        'ice-blue': '#EAF6FF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'hero-float': '4000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'hero-float': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'hero-float': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=Cairo:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    @keyframes floatSlow { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-8px); } }
+    @keyframes sparklePulse { 0%, 100% { opacity: 0.45; transform: scale(0.9); } 50% { opacity: 1; transform: scale(1.12); } }
+    .animate-float { animation: floatSlow 4s ease-in-out infinite; }
+    .animate-sparkle { animation: sparklePulse 2.8s ease-in-out infinite; }
+    html[dir="rtl"] body, html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3, html[dir="rtl"] p, html[dir="rtl"] span, html[dir="rtl"] a, html[dir="rtl"] button, html[dir="rtl"] input, html[dir="rtl"] select, html[dir="rtl"] label {
+      font-family: 'Cairo', 'Poppins', 'Inter', sans-serif;
+    }
+    .brand-wordmark { font-family: 'Poppins', sans-serif !important; direction: ltr; unicode-bidi: isolate; }
+    @media (prefers-reduced-motion: reduce) { .animate-float, .animate-sparkle { animation: none; } }
+  </style>
+</head>
+<body class="bg-ice-blue text-deep-navy font-body antialiased">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Sticky Compact Mobile Header -->
+    <header class="sticky top-0 z-50 bg-deep-navy/95 backdrop-blur-md border-b border-dark-blue">
+      <div class="px-gutter-md h-16 flex items-center justify-between gap-2">
+        <a href="HomeMobile.html" class="flex items-center gap-2" aria-label="Smile Home">
+          <svg class="w-8 h-8 text-light-blue shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="12" fill="#0D3E7C"></rect>
+            <path d="M10 19.5C12.2 23.5 23.8 23.5 26 19.5" stroke="#5BAFF9" stroke-width="2.8" stroke-linecap="round"></path>
+            <circle cx="13" cy="14" r="1.6" fill="#EAF6FF"></circle>
+            <circle cx="23" cy="14" r="1.6" fill="#EAF6FF"></circle>
+          </svg>
+          <span class="brand-wordmark font-headline text-title-md font-bold text-ice-blue">Smile</span>
+        </a>
+
+        <div class="flex items-center gap-2">
+          <button id="lang-toggle" type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-dark-blue border border-light-blue/40 text-ice-blue font-headline text-label-sm" aria-label="Toggle language">
+            <span class="material-symbols-outlined text-body-md text-light-blue" aria-hidden="true">translate</span>
+            <span id="lang-label">AR</span>
+          </button>
+          <a href="../book-appointment-mobile/BookAppointmentMobile.html" class="px-4 py-2 rounded-full bg-gradient-to-r from-primary-blue to-light-blue text-deep-navy font-headline text-label-sm" data-i18n="nav_book">Book Now</a>
+          <button id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" class="w-9 h-9 rounded-full bg-dark-blue border border-light-blue/30 text-ice-blue flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Nav Drawer -->
+      <nav id="mobile-nav" class="hidden px-gutter-md pb-4 pt-2 border-t border-dark-blue flex flex-col gap-2 bg-deep-navy" aria-label="Mobile Navigation">
+        <a href="HomeMobile.html" class="py-2 font-headline text-label-lg text-light-blue" data-i18n="nav_home">Home</a>
+        <a href="../services-mobile/ServicesMobile.html" class="py-2 font-headline text-label-lg text-ice-blue" data-i18n="nav_services">Services</a>
+        <a href="../doctors-mobile/DoctorsMobile.html" class="py-2 font-headline text-label-lg text-ice-blue" data-i18n="nav_doctors">Doctors</a>
+        <a href="#contact" class="py-2 font-headline text-label-lg text-ice-blue" data-i18n="nav_contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero (Dark Navy + Glowing Orbs) -->
+      <section class="relative overflow-hidden bg-deep-navy text-ice-blue px-gutter-md py-12">
+        <div class="pointer-events-none absolute -top-16 -right-16 w-64 h-64 rounded-full bg-light-blue/20 blur-3xl"></div>
+        <div class="pointer-events-none absolute bottom-10 -left-16 w-64 h-64 rounded-full bg-primary-blue/25 blur-3xl"></div>
+
+        <div class="relative flex flex-col gap-5">
+          <div class="inline-flex items-center gap-2 self-start px-3.5 py-1 rounded-full bg-dark-blue/80 border border-light-blue/30 text-soft-blue">
+            <span class="material-symbols-outlined text-body-md text-light-blue" aria-hidden="true">verified</span>
+            <span class="font-headline text-label-sm" data-i18n="hero_badge">Modern Gentle Dentistry</span>
+          </div>
+
+          <h1 class="font-headline text-display-lg-mobile text-ice-blue text-balance" data-i18n="hero_title" data-design-text-token="display-lg-mobile">
+            Your Smile, Our Passion
+          </h1>
+
+          <p class="font-body text-body-md text-soft-blue text-pretty" data-i18n="hero_subtitle" data-design-text-token="body-md">
+            Modern dental care in a calm, comfortable space.
+          </p>
+
+          <div class="flex flex-col gap-3 pt-1">
+            <a href="../book-appointment-mobile/BookAppointmentMobile.html" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-gradient-to-r from-primary-blue to-light-blue text-deep-navy font-headline text-label-lg shadow-lg shadow-primary-blue/30">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+              <span data-i18n="hero_cta_primary">Book Appointment</span>
+            </a>
+            <a href="../services-mobile/ServicesMobile.html" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-dark-blue/60 border border-light-blue/50 text-ice-blue font-headline text-label-lg">
+              <span data-i18n="hero_cta_secondary">Our Services</span>
+            </a>
+          </div>
+
+          <div class="relative mt-4 animate-float">
+            <div class="rounded-2xl overflow-hidden border border-light-blue/40 bg-dark-blue shadow-xl">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBaG8AV9C6lMFxzITN0e9PWaKNsuYJrPOB58hG-7t5sAwBV_Z7Vis2fCa01DIdj_gjlU6kj8LpCRwutMav25pwu0MlePcGqAjBn-oDdtAQ-f_5FUVOo7GxhT7CEKT7Ju4C4NKLV0XHii7Qs-ooTWFMQJfaGJ27D5uRzniJGRxlcHEgR6HXXQRrulB3fk3Ucz0VC5W11MlJxkllihcmZpzvD2nozKAtLmgisWSf_PG7ExlA-8Q" alt="Bright healthy smile" class="w-full h-64 object-cover">
+            </div>
+            <svg class="animate-sparkle absolute -top-3 -right-2 w-8 h-8 text-light-blue" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z"></path>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services (6 Cards Stacked) -->
+      <section class="bg-ice-blue px-gutter-md py-12 flex flex-col gap-6">
+        <div class="flex flex-col gap-2">
+          <span class="font-headline text-label-lg text-dark-blue" data-i18n="services_eyebrow">Specialized Treatments</span>
+          <h2 class="font-headline text-headline-lg-mobile text-deep-navy" data-i18n="services_title" data-design-text-token="headline-lg-mobile">Gentle Care for Every Smile</h2>
+        </div>
+
+        <div class="grid grid-cols-1 gap-4">
+          <article class="rounded-2xl bg-ice-blue border border-soft-blue p-5 shadow-md shadow-deep-navy/5 flex items-start gap-4">
+            <div class="w-11 h-11 rounded-xl bg-soft-blue/50 flex items-center justify-center text-primary-blue shrink-0"><span class="material-symbols-outlined" aria-hidden="true">auto_awesome</span></div>
+            <div class="flex flex-col gap-1">
+              <h3 class="font-headline text-title-md text-deep-navy" data-i18n="srv_whitening">Whitening</h3>
+              <p class="font-body text-body-md text-dark-blue" data-i18n="srv_whitening_desc">Enamel-safe LED brightening in a calm 45-minute visit.</p>
+            </div>
+          </article>
+          <article class="rounded-2xl bg-ice-blue border border-soft-blue p-5 shadow-md shadow-deep-navy/5 flex items-start gap-4">
+            <div class="w-11 h-11 rounded-xl bg-soft-blue/50 flex items-center justify-center text-primary-blue shrink-0"><span class="material-symbols-outlined" aria-hidden="true">medical_services</span></div>
+            <div class="flex flex-col gap-1">
+              <h3 class="font-headline text-title-md text-deep-navy" data-i18n="srv_implants">Implants</h3>
+              <p class="font-body text-body-md text-dark-blue" data-i18n="srv_implants_desc">3D-guided titanium implants that feel like natural teeth.</p>
+            </div>
+          </article>
+          <article class="rounded-2xl bg-ice-blue border border-soft-blue p-5 shadow-md shadow-deep-navy/5 flex items-start gap-4">
+            <div class="w-11 h-11 rounded-xl bg-soft-blue/50 flex items-center justify-center text-primary-blue shrink-0"><span class="material-symbols-outlined" aria-hidden="true">straighten</span></div>
+            <div class="flex flex-col gap-1">
+              <h3 class="font-headline text-title-md text-deep-navy" data-i18n="srv_aligners">Aligners</h3>
+              <p class="font-body text-body-md text-dark-blue" data-i18n="srv_aligners_desc">Clear removable aligners custom-mapped from 3D scans.</p>
+            </div>
+          </article>
+          <article class="rounded-2xl bg-ice-blue border border-soft-blue p-5 shadow-md shadow-deep-navy/5 flex items-start gap-4">
+            <div class="w-11 h-11 rounded-xl bg-soft-blue/50 flex items-center justify-center text-primary-blue shrink-0"><span class="material-symbols-outlined" aria-hidden="true">healing</span></div>
+            <div class="flex flex-col gap-1">
+              <h3 class="font-headline text-title-md text-deep-navy" data-i18n="srv_rootcanal">Root Canal</h3>
+              <p class="font-body text-body-md text-dark-blue" data-i18n="srv_rootcanal_desc">Microscopic, pain-managed care that saves your tooth.</p>
+            </div>
+          </article>
+          <article class="rounded-2xl bg-ice-blue border border-soft-blue p-5 shadow-md shadow-deep-navy/5 flex items-start gap-4">
+            <div class="w-11 h-11 rounded-xl bg-soft-blue/50 flex items-center justify-center text-primary-blue shrink-0"><span class="material-symbols-outlined" aria-hidden="true">clean_hands</span></div>
+            <div class="flex flex-col gap-1">
+              <h3 class="font-headline text-title-md text-deep-navy" data-i18n="srv_cleaning">Cleaning</h3>
+              <p class="font-body text-body-md text-dark-blue" data-i18n="srv_cleaning_desc">Gentle ultrasonic scaling and warm air-polishing.</p>
+            </div>
+          </article>
+          <article class="rounded-2xl bg-ice-blue border border-soft-blue p-5 shadow-md shadow-deep-navy/5 flex items-start gap-4">
+            <div class="w-11 h-11 rounded-xl bg-soft-blue/50 flex items-center justify-center text-primary-blue shrink-0"><span class="material-symbols-outlined" aria-hidden="true">child_care</span></div>
+            <div class="flex flex-col gap-1">
+              <h3 class="font-headline text-title-md text-deep-navy" data-i18n="srv_kids">Kids Dentistry</h3>
+              <p class="font-body text-body-md text-dark-blue" data-i18n="srv_kids_desc">Warm, playful checkups for lifelong confidence.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Stats Strip (Dark Navy) -->
+      <section class="bg-deep-navy text-ice-blue px-gutter-md py-10 grid grid-cols-2 gap-6 text-center">
+        <div>
+          <p class="font-headline text-headline-lg-mobile text-light-blue tabular-nums">15+</p>
+          <p class="font-body text-label-sm text-soft-blue" data-i18n="stat_years">Years of Experience</p>
+        </div>
+        <div>
+          <p class="font-headline text-headline-lg-mobile text-light-blue tabular-nums">18,400+</p>
+          <p class="font-body text-label-sm text-soft-blue" data-i18n="stat_patients">Happy Patients</p>
+        </div>
+        <div>
+          <p class="font-headline text-headline-lg-mobile text-light-blue tabular-nums">12</p>
+          <p class="font-body text-label-sm text-soft-blue" data-i18n="stat_doctors">Specialist Doctors</p>
+        </div>
+        <div>
+          <p class="font-headline text-headline-lg-mobile text-light-blue tabular-nums">32,500+</p>
+          <p class="font-body text-label-sm text-soft-blue" data-i18n="stat_procedures">Procedures</p>
+        </div>
+      </section>
+
+      <!-- Before / After Slider -->
+      <section class="bg-ice-blue px-gutter-md py-12 flex flex-col gap-5">
+        <h2 class="font-headline text-headline-lg-mobile text-deep-navy" data-i18n="ba_title" data-design-text-token="headline-lg-mobile">See the Difference Precision Makes</h2>
+        <div class="relative rounded-2xl overflow-hidden border-2 border-soft-blue shadow-lg select-none" id="ba-container">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAqG6epp_RHnRbSjxWHERVZPW5FIAjlCUBjWPvUiI6Kw4l2FanEL2uNNkKvYK9DU1_UyUOk8u5LvgAUGi7nLUzV8PELvOrYrsz0fWPxbCpAsLm5V5Q76__ADoNIjqRdbjVUxpGsTWuEEsfqwl9dHxQsBVUoiYb3xNTa7Gzs5M_cxekEs76LZadcupKCMBZPKC3orAD8jMGmrzLqVjCNZqqGkNBVeEWssuXPRhthEWTaRyzj73g" alt="Smile after treatment" class="w-full h-56 object-cover block">
+          <div id="ba-before-wrap" class="absolute inset-0 overflow-hidden" style="width: 50%;">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBuspu1eEsn7cHgsmrThYYaRSA8-C401hjHOYAJ5xkjAfG7pb7g8330ghQVA7oE7ouB7Ueuljm_0KJ6UntBbZ3YhTLv-ippURZTiPjNd1y-QzORFP6St75yHZf_62_kdAralC2gK9VkTBYBs4l7mtG_DnpT8WfwVDXb-_WJHN3G9M2v_NucP3E6fpq_l9CdcvggmTBtTshnaLbh8x_LIU7pSgP0IUBcoQ3oA6XaLjfDmXcqzGhI" alt="Smile before treatment" class="h-56 max-w-none object-cover block" id="ba-before-img" style="width: 358px;">
+          </div>
+          <div id="ba-divider" class="absolute top-0 bottom-0 w-1 bg-ice-blue pointer-events-none" style="left: 50%;">
+            <div class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-9 h-9 rounded-full bg-gradient-to-r from-primary-blue to-light-blue border-2 border-ice-blue flex items-center justify-center text-deep-navy">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">compare_arrows</span>
+            </div>
+          </div>
+          <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-deep-navy/85 text-ice-blue font-headline text-label-sm" data-i18n="ba_before">Before</span>
+          <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-deep-navy/85 text-ice-blue font-headline text-label-sm" data-i18n="ba_after">After</span>
+          <input id="ba-range" type="range" min="10" max="90" value="50" aria-label="Before and after comparison" class="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-10">
+        </div>
+      </section>
+
+      <!-- Doctors (Dark Navy) -->
+      <section class="bg-deep-navy text-ice-blue px-gutter-md py-12 flex flex-col gap-6">
+        <h2 class="font-headline text-headline-lg-mobile text-ice-blue" data-i18n="docs_title" data-design-text-token="headline-lg-mobile">Caring Experts You Can Trust</h2>
+        <div class="flex flex-col gap-4">
+          <article class="rounded-2xl bg-dark-blue/70 border border-light-blue/25 overflow-hidden flex items-center gap-4 p-3">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDLXFmhEPWno5h1B6XPe_K2Q8GbrJ3C_3unVbMwE_asSS-dMoRNgM-gh6NAbNrmhvJ5_fBGbP1w-hOm5LUTg4YAlMVky5qG0ol17oPYI-uz_F6mAHMRtPTpya_XvB7GYLVCoPOZSHAXs4IjswYr2osPVeL0GuMYxPHXKzFigCO3AWJtcZOSpbJHL97wxkqlkb8p19UVM7_nBB6TqWovh6R_IlwwpBtambs27vHKImazcgaABQ" alt="Dr. Sarah Al-Mansoor" class="w-20 h-20 rounded-xl object-cover object-top shrink-0">
+            <div>
+              <h3 class="font-headline text-title-md text-ice-blue" data-i18n="doc1_name">Dr. Sarah Al-Mansoor</h3>
+              <p class="font-body text-label-sm text-light-blue" data-i18n="doc1_role">Cosmetic &amp; Restorative</p>
+            </div>
+          </article>
+          <article class="rounded-2xl bg-dark-blue/70 border border-light-blue/25 overflow-hidden flex items-center gap-4 p-3">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDFwAd4EYHP7i_OZ76GV7q2RELbCZAF9yX4xEkuJD_T0JkNDI4Y6_CWgHABGmxCavTvg2GrxQaenZiT7nR4JA5iXn6w_MDmZNqqcX8CDsGFtjhuhkDy6sNM8Kvf9Ss0-38tUZh3gqyDe8yNMAoIKT3OnKlLFTUiC_iaK7A9xrjGCkRD_COGPBxRv8ff16yT1_VqWTB6xePLQd6o_Tmk5L_bkiT1dxhqGV2kIdRIDj4Fnoux8BI" alt="Dr. Omar Haddad" class="w-20 h-20 rounded-xl object-cover object-top shrink-0">
+            <div>
+              <h3 class="font-headline text-title-md text-ice-blue" data-i18n="doc2_name">Dr. Omar Haddad</h3>
+              <p class="font-body text-label-sm text-light-blue" data-i18n="doc2_role">Orthodontist &amp; Aligners</p>
+            </div>
+          </article>
+          <article class="rounded-2xl bg-dark-blue/70 border border-light-blue/25 overflow-hidden flex items-center gap-4 p-3">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD1KViaiWfxt90H61c9hxCZn3xLjf6dvguacq525u9SoTq8G4n_JeFAwN51d_2V9mtz7DDWSNiTZ_giqwZ3ckmcsfkob1KWca8xQYp2zXbuX6NqJnoXOP6MJfhvQELZE1OMElkNUWelqOnbF1ucguZqgJ19SjOdXlxCn9LtR-ru56Nu_xrBAZNSmzSj7Q33whoZ1F9ucspJgZm9XcVoGIfpNhwqNSll7OmkMRTDEOTQOAlCMw9l" alt="Dr. Leila Farouk" class="w-20 h-20 rounded-xl object-cover object-top shrink-0">
+            <div>
+              <h3 class="font-headline text-title-md text-ice-blue" data-i18n="doc3_name">Dr. Leila Farouk</h3>
+              <p class="font-body text-label-sm text-light-blue" data-i18n="doc3_role">Pediatric &amp; Preventive</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Testimonials + Quick Form (Ice Blue) -->
+      <section class="bg-ice-blue px-gutter-md py-12 flex flex-col gap-10">
+        <div class="rounded-2xl bg-ice-blue border border-soft-blue p-6 shadow-lg shadow-deep-navy/5 flex flex-col gap-4">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-1 text-primary-blue">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            </div>
+            <button id="next-testimonial" type="button" aria-label="Next review" class="w-9 h-9 rounded-full border border-soft-blue text-deep-navy flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+            </button>
+          </div>
+          <p id="testimonial-quote" class="font-body text-body-md text-deep-navy">&#34;Smile feels like a calm wellness lounge. Zero sensitivity during my whitening.&#34;</p>
+          <p id="testimonial-author" class="font-headline text-label-lg text-dark-blue">Nadia Kareem</p>
+        </div>
+
+        <form id="home-booking-form" class="rounded-2xl bg-soft-blue/35 border border-soft-blue p-6 flex flex-col gap-4">
+          <h2 class="font-headline text-title-lg text-deep-navy" data-i18n="form_title">Ready for a Brighter Smile?</h2>
+          <input type="text" required placeholder="Full Name" class="w-full rounded-xl bg-ice-blue border border-soft-blue px-4 py-3 text-body-md text-deep-navy placeholder:text-dark-blue/60">
+          <input type="tel" required placeholder="+971 50 123 4567" class="w-full rounded-xl bg-ice-blue border border-soft-blue px-4 py-3 text-body-md text-deep-navy placeholder:text-dark-blue/60">
+          <select class="w-full rounded-xl bg-ice-blue border border-soft-blue px-4 py-3 text-body-md text-deep-navy">
+            <option>Whitening</option><option>Implants</option><option>Aligners</option><option>Root Canal</option><option>Cleaning</option><option>Kids Dentistry</option>
+          </select>
+          <input type="date" required class="w-full rounded-xl bg-ice-blue border border-soft-blue px-4 py-3 text-body-md text-deep-navy">
+          <button type="submit" class="w-full py-3.5 rounded-full bg-gradient-to-r from-primary-blue to-light-blue text-deep-navy font-headline text-label-lg" data-i18n="form_submit">Book Appointment</button>
+          <p id="home-form-status" class="hidden font-headline text-label-sm text-dark-blue" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <!-- Dark Footer -->
+    <footer id="contact" class="bg-deep-navy text-ice-blue px-gutter-md py-10 border-t border-dark-blue flex flex-col gap-6">
+      <div class="flex items-center gap-2">
+        <svg class="w-8 h-8 text-light-blue" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="12" fill="#0D3E7C"></rect>
+          <path d="M10 19.5C12.2 23.5 23.8 23.5 26 19.5" stroke="#5BAFF9" stroke-width="2.8" stroke-linecap="round"></path>
+        </svg>
+        <span class="brand-wordmark font-headline text-title-md font-bold text-ice-blue">Smile</span>
+      </div>
+      <div class="flex flex-col gap-1">
+        <p class="font-body text-label-sm text-soft-blue" data-i18n="footer_hours_1">Sat – Thu: 9:00 AM – 9:00 PM</p>
+        <p class="font-body text-label-sm text-soft-blue" data-i18n="footer_loc">Al Wasl Boulevard, Building 4, Suite 202</p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var menuBtn = document.getElementById('menu-btn');
+      var mobileNav = document.getElementById('mobile-nav');
+      menuBtn.addEventListener('click', function () {
+        var open = !mobileNav.classList.contains('hidden');
+        mobileNav.classList.toggle('hidden', open);
+        menuBtn.setAttribute('aria-expanded', String(!open));
+      });
+      var range = document.getElementById('ba-range');
+      var wrap = document.getElementById('ba-before-wrap');
+      var divider = document.getElementById('ba-divider');
+      var container = document.getElementById('ba-container');
+      var beforeImg = document.getElementById('ba-before-img');
+      if (container && beforeImg) beforeImg.style.width = container.offsetWidth + 'px';
+      if (range) range.addEventListener('input', function () { wrap.style.width = range.value + '%'; divider.style.left = range.value + '%'; });
+
+      var isAr = false;
+      var arDict = {
+        nav_home: 'الرئيسية', nav_services: 'الخدمات', nav_doctors: 'الأطباء', nav_contact: 'تواصل معنا', nav_book: 'احجز الآن',
+        hero_badge: 'رعاية أسنان حديثة ولطيفة', hero_title: 'ابتسامتك، شغفنا', hero_subtitle: 'رعاية أسنان حديثة في مساحة هادئة ومريحة.',
+        hero_cta_primary: 'احجز موعداً', hero_cta_secondary: 'خدماتنا',
+        services_eyebrow: 'علاجات متخصصة', services_title: 'عناية لطيفة لكل ابتسامة',
+        srv_whitening: 'تبييض الأسنان', srv_whitening_desc: 'تفتيح آمن بتقنية LED في جلسة هادئة لمدة 45 دقيقة.',
+        srv_implants: 'زراعة الأسنان', srv_implants_desc: 'زراعات تيتانيوم موجهة ثلاثية الأبعاد.',
+        srv_aligners: 'التقويم الشفاف', srv_aligners_desc: 'قوالب شفافة مخصصة بالمسح الرقمي.',
+        srv_rootcanal: 'علاج الجذور', srv_rootcanal_desc: 'علاج مجهري لطيف يحافظ على أسنانك.',
+        srv_cleaning: 'تنظيف الأسنان', srv_cleaning_desc: 'تنظيف بالموجات فوق الصوتية لصحة اللثة.',
+        srv_kids: 'أسنان الأطفال', srv_kids_desc: 'فحوصات ممتعة لبناء ثقة الأطفال.',
+        stat_years: 'سنوات الخبرة', stat_patients: 'مريض سعيد', stat_doctors: 'طبيب مختص', stat_procedures: 'إجراء ناجح',
+        ba_title: 'شاهد الفرق الذي تصنعه الدقة', ba_before: 'قبل', ba_after: 'بعد',
+        docs_title: 'خبراء تثق بهم', doc1_name: 'د. سارة المنصور', doc1_role: 'تجميل وترميم الأسنان',
+        doc2_name: 'د. عمر حداد', doc2_role: 'تقويم الأسنان', doc3_name: 'د. ليلى فاروق', doc3_role: 'أسنان الأطفال',
+        form_title: 'مستعد لابتسامة أكثر إشراقاً؟', form_submit: 'احجز موعداً',
+        footer_hours_1: 'السبت – الخميس: 9:00 صباحاً – 9:00 مساءً', footer_loc: 'بوليفارد الوصل، مبنى 4، جناح 202'
+      };
+      var enDict = {};
+      document.querySelectorAll('[data-i18n]').forEach(function (el) { enDict[el.getAttribute('data-i18n')] = el.textContent; });
+      document.getElementById('lang-toggle').addEventListener('click', function () {
+        isAr = !isAr;
+        document.documentElement.setAttribute('dir', isAr ? 'rtl' : 'ltr');
+        document.documentElement.setAttribute('lang', isAr ? 'ar' : 'en');
+        document.getElementById('lang-label').textContent = isAr ? 'EN' : 'AR';
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          var k = el.getAttribute('data-i18n');
+          el.textContent = isAr ? (arDict[k] || enDict[k]) : enDict[k];
+        });
+      });
+      document.getElementById('home-booking-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var s = document.getElementById('home-form-status');
+        s.textContent = isAr ? 'تم استلام طلبك بنجاح!' : 'Request received! We will confirm shortly.';
+        s.classList.remove('hidden');
+      });
+    })();
+  </script>
+
+
+</body></html>

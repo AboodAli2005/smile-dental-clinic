@@ -1,0 +1,328 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment — Smile Dental Clinic</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#0A1F44',
+        'dark-blue': '#0D3E7C',
+        'primary-blue': '#1579E6',
+        'light-blue': '#5BAFF9',
+        'soft-blue': '#B9DEFF',
+        'ice-blue': '#EAF6FF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'hero-float': '4000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'hero-float': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'hero-float': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=Cairo:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    html[dir="rtl"] body, html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3, html[dir="rtl"] p, html[dir="rtl"] span, html[dir="rtl"] a, html[dir="rtl"] button, html[dir="rtl"] input, html[dir="rtl"] select, html[dir="rtl"] label {
+      font-family: 'Cairo', 'Poppins', 'Inter', sans-serif;
+    }
+    .brand-wordmark { font-family: 'Poppins', sans-serif !important; direction: ltr; unicode-bidi: isolate; }
+  </style>
+</head>
+<body class="bg-ice-blue text-deep-navy font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Navbar (Shared Shell) -->
+    <header class="sticky top-0 z-50 bg-deep-navy/90 backdrop-blur-md border-b border-dark-blue">
+      <div class="max-w-7xl mx-auto px-gutter-lg h-20 flex items-center justify-between gap-6">
+        <a href="../home-desktop/HomeDesktop.html" class="flex items-center gap-2.5" aria-label="Smile Home">
+          <svg class="w-9 h-9 text-light-blue shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="12" fill="#0D3E7C"></rect>
+            <path d="M10 19.5C12.2 23.5 23.8 23.5 26 19.5" stroke="#5BAFF9" stroke-width="2.8" stroke-linecap="round"></path>
+            <circle cx="13" cy="14" r="1.6" fill="#EAF6FF"></circle>
+            <circle cx="23" cy="14" r="1.6" fill="#EAF6FF"></circle>
+          </svg>
+          <span class="brand-wordmark font-headline text-title-lg font-bold text-ice-blue tracking-tight">Smile</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-8" aria-label="Primary Navigation">
+          <a href="../home-desktop/HomeDesktop.html" class="font-headline text-label-lg text-ice-blue hover:text-light-blue transition-colors" data-i18n="nav_home" data-design-text-token="label-lg">Home</a>
+          <a href="../services-desktop/ServicesDesktop.html" class="font-headline text-label-lg text-ice-blue hover:text-light-blue transition-colors" data-i18n="nav_services" data-design-text-token="label-lg">Services</a>
+          <a href="../doctors-desktop/DoctorsDesktop.html" class="font-headline text-label-lg text-ice-blue hover:text-light-blue transition-colors" data-i18n="nav_doctors" data-design-text-token="label-lg">Doctors</a>
+          <a href="#contact" class="font-headline text-label-lg text-ice-blue hover:text-light-blue transition-colors" data-i18n="nav_contact" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <button id="lang-toggle" type="button" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-dark-blue border border-light-blue/40 text-ice-blue font-headline text-label-lg hover:bg-primary-blue/30 transition-colors" aria-label="Toggle language">
+            <span class="material-symbols-outlined text-title-md text-light-blue" aria-hidden="true">translate</span>
+            <span id="lang-label" data-design-text-token="label-lg">AR</span>
+          </button>
+          <a href="BookAppointmentDesktop.html" data-component-id="button-nav" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-full bg-gradient-to-r from-primary-blue to-light-blue text-deep-navy font-headline shadow-lg shadow-primary-blue/25">
+            <span data-design-text-token="label-lg" class="font-headline text-label-lg" data-i18n="nav_book">Book Now</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Dark Navy Header -->
+      <section class="relative overflow-hidden bg-deep-navy text-ice-blue py-14">
+        <div class="pointer-events-none absolute -top-24 left-1/3 w-96 h-96 rounded-full bg-primary-blue/25 blur-3xl"></div>
+        <div class="relative max-w-7xl mx-auto px-gutter-lg flex flex-col gap-3">
+          <span class="font-headline text-label-lg text-light-blue" data-i18n="bk_eyebrow" data-design-text-token="label-lg">60-Second Scheduling</span>
+          <h1 class="font-headline text-display-lg text-ice-blue" data-i18n="bk_title" data-design-text-token="display-lg">Book Your Appointment</h1>
+          <p class="font-body text-body-lg text-soft-blue max-w-2xl" data-i18n="bk_sub" data-design-text-token="body-lg">Choose your treatment, preferred specialist, and a time that fits your day.</p>
+        </div>
+      </section>
+
+      <!-- Booking Form & Summary -->
+      <section class="bg-ice-blue py-section">
+        <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+          <form id="full-booking-form" class="lg:col-span-7 rounded-2xl bg-ice-blue border border-soft-blue p-8 shadow-xl shadow-deep-navy/5 flex flex-col gap-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <label class="flex flex-col gap-2">
+                <span class="font-headline text-label-lg text-deep-navy" data-i18n="bk_service" data-design-text-token="label-lg">Select Service</span>
+                <select id="bk-service" class="w-full rounded-xl bg-ice-blue border border-soft-blue px-4 py-3.5 text-body-md text-deep-navy focus:border-primary-blue focus:ring-2 focus:ring-light-blue/40 focus:outline-none">
+                  <option value="Whitening">Whitening</option>
+                  <option value="Implants">Implants</option>
+                  <option value="Aligners">Aligners</option>
+                  <option value="Root Canal">Root Canal</option>
+                  <option value="Cleaning">Cleaning</option>
+                  <option value="Kids Dentistry">Kids Dentistry</option>
+                </select>
+              </label>
+
+              <label class="flex flex-col gap-2">
+                <span class="font-headline text-label-lg text-deep-navy" data-i18n="bk_doctor" data-design-text-token="label-lg">Preferred Doctor</span>
+                <select id="bk-doctor" class="w-full rounded-xl bg-ice-blue border border-soft-blue px-4 py-3.5 text-body-md text-deep-navy focus:border-primary-blue focus:ring-2 focus:ring-light-blue/40 focus:outline-none">
+                  <option value="Dr. Sarah Al-Mansoor">Dr. Sarah Al-Mansoor</option>
+                  <option value="Dr. Omar Haddad">Dr. Omar Haddad</option>
+                  <option value="Dr. Leila Farouk">Dr. Leila Farouk</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <label class="flex flex-col gap-2">
+                <span class="font-headline text-label-lg text-deep-navy" data-i18n="bk_date" data-design-text-token="label-lg">Preferred Date</span>
+                <input id="bk-date" type="date" value="2026-12-10" required class="w-full rounded-xl bg-ice-blue border border-soft-blue px-4 py-3.5 text-body-md text-deep-navy focus:border-primary-blue focus:ring-2 focus:ring-light-blue/40 focus:outline-none">
+              </label>
+
+              <div class="flex flex-col gap-2">
+                <span class="font-headline text-label-lg text-deep-navy" data-i18n="bk_time" data-design-text-token="label-lg">Time Slot</span>
+                <div class="grid grid-cols-3 gap-2">
+                  <button type="button" data-slot="10:00 AM" class="slot-btn px-3 py-3 rounded-xl bg-gradient-to-r from-primary-blue to-light-blue text-deep-navy font-headline text-label-sm tabular-nums">10:00 AM</button>
+                  <button type="button" data-slot="1:30 PM" class="slot-btn px-3 py-3 rounded-xl bg-soft-blue/40 border border-soft-blue text-deep-navy font-headline text-label-sm tabular-nums hover:border-primary-blue">1:30 PM</button>
+                  <button type="button" data-slot="4:30 PM" class="slot-btn px-3 py-3 rounded-xl bg-soft-blue/40 border border-soft-blue text-deep-navy font-headline text-label-sm tabular-nums hover:border-primary-blue">4:30 PM</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <label class="flex flex-col gap-2">
+                <span class="font-headline text-label-lg text-deep-navy" data-i18n="bk_name" data-design-text-token="label-lg">Full Name</span>
+                <input type="text" required placeholder="Layla Mansour" class="w-full rounded-xl bg-ice-blue border border-soft-blue px-4 py-3.5 text-body-md text-deep-navy placeholder:text-dark-blue/60 focus:border-primary-blue focus:ring-2 focus:ring-light-blue/40 focus:outline-none">
+              </label>
+              <label class="flex flex-col gap-2">
+                <span class="font-headline text-label-lg text-deep-navy" data-i18n="bk_phone" data-design-text-token="label-lg">Phone Number</span>
+                <input type="tel" required placeholder="+971 50 123 4567" class="w-full rounded-xl bg-ice-blue border border-soft-blue px-4 py-3.5 text-body-md text-deep-navy placeholder:text-dark-blue/60 focus:border-primary-blue focus:ring-2 focus:ring-light-blue/40 focus:outline-none">
+              </label>
+            </div>
+
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-gradient-to-r from-primary-blue to-light-blue text-deep-navy font-headline shadow-lg shadow-primary-blue/25 hover:opacity-95 transition-opacity">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="label-lg" class="font-headline text-label-lg" data-i18n="bk_submit">Confirm Appointment</span>
+            </button>
+
+            <div id="bk-confirm" class="hidden rounded-xl bg-soft-blue/50 border border-primary-blue p-4 font-headline text-label-lg text-deep-navy" role="status"></div>
+          </form>
+
+          <!-- Summary Card (Dark Navy) -->
+          <aside class="lg:col-span-5 rounded-2xl bg-deep-navy text-ice-blue p-8 border border-dark-blue shadow-xl flex flex-col gap-6">
+            <h2 class="font-headline text-title-lg text-ice-blue" data-i18n="sum_title" data-design-text-token="title-lg">Visit Summary</h2>
+
+            <div class="flex flex-col gap-4 border-y border-dark-blue py-5">
+              <div class="flex items-center justify-between">
+                <span class="font-body text-body-md text-soft-blue" data-i18n="sum_service">Service</span>
+                <span id="sum-service-val" class="font-headline text-label-lg text-light-blue">Whitening</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="font-body text-body-md text-soft-blue" data-i18n="sum_doctor">Specialist</span>
+                <span id="sum-doctor-val" class="font-headline text-label-lg text-ice-blue">Dr. Sarah Al-Mansoor</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="font-body text-body-md text-soft-blue" data-i18n="sum_time">Selected Slot</span>
+                <span id="sum-slot-val" class="font-headline text-label-lg text-ice-blue tabular-nums">10:00 AM</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-light-blue" aria-hidden="true">location_on</span>
+                <span class="font-body text-body-md text-soft-blue" data-i18n="footer_loc">Al Wasl Boulevard, Building 4, Suite 202</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-light-blue" aria-hidden="true">schedule</span>
+                <span class="font-body text-body-md text-soft-blue" data-i18n="sum_free">Free parking &amp; zero cancellation fee</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <!-- Dark Footer (Shared Shell) -->
+    <footer id="contact" class="bg-deep-navy text-ice-blue border-t border-dark-blue py-14">
+      <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 md:grid-cols-12 gap-10">
+        <div class="md:col-span-4 flex flex-col gap-4">
+          <div class="flex items-center gap-2.5">
+            <svg class="w-9 h-9 text-light-blue shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <rect width="36" height="36" rx="12" fill="#0D3E7C"></rect>
+              <path d="M10 19.5C12.2 23.5 23.8 23.5 26 19.5" stroke="#5BAFF9" stroke-width="2.8" stroke-linecap="round"></path>
+              <circle cx="13" cy="14" r="1.6" fill="#EAF6FF"></circle>
+              <circle cx="23" cy="14" r="1.6" fill="#EAF6FF"></circle>
+            </svg>
+            <span class="brand-wordmark font-headline text-title-lg font-bold text-ice-blue">Smile</span>
+          </div>
+          <p class="font-body text-body-md text-soft-blue max-w-xs" data-i18n="footer_tag">Modern dental care in a calm, comfortable space.</p>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-2">
+          <h3 class="font-headline text-title-md text-ice-blue" data-i18n="footer_hours_title">Working Hours</h3>
+          <p class="font-body text-body-md text-soft-blue" data-i18n="footer_hours_1">Sat – Thu: 9:00 AM – 9:00 PM</p>
+          <p class="font-body text-body-md text-soft-blue" data-i18n="footer_hours_2">Fri: 2:00 PM – 8:00 PM</p>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-3">
+          <h3 class="font-headline text-title-md text-ice-blue" data-i18n="footer_loc_title">Location &amp; Social</h3>
+          <p class="font-body text-body-md text-soft-blue" data-i18n="footer_loc">Al Wasl Boulevard, Building 4, Suite 202</p>
+          <div class="flex items-center gap-3 pt-1">
+            <a href="#contact" aria-label="Instagram" class="w-10 h-10 rounded-full bg-dark-blue border border-light-blue/30 flex items-center justify-center text-ice-blue hover:bg-primary-blue/40 transition-colors">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1"></circle></svg>
+            </a>
+            <a href="#contact" aria-label="X" class="w-10 h-10 rounded-full bg-dark-blue border border-light-blue/30 flex items-center justify-center text-ice-blue hover:bg-primary-blue/40 transition-colors">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+            </a>
+            <a href="#contact" aria-label="Phone" class="w-10 h-10 rounded-full bg-dark-blue border border-light-blue/30 flex items-center justify-center text-ice-blue hover:bg-primary-blue/40 transition-colors">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var srv = document.getElementById('bk-service');
+      var doc = document.getElementById('bk-doctor');
+      var slots = document.querySelectorAll('.slot-btn');
+      var activeSlot = '10:00 AM';
+      var isAr = false;
+
+      srv.addEventListener('change', function () { document.getElementById('sum-service-val').textContent = srv.value; });
+      doc.addEventListener('change', function () { document.getElementById('sum-doctor-val').textContent = doc.value; });
+      slots.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeSlot = btn.getAttribute('data-slot');
+          document.getElementById('sum-slot-val').textContent = activeSlot;
+          slots.forEach(function (b) {
+            b.className = b === btn
+              ? 'slot-btn px-3 py-3 rounded-xl bg-gradient-to-r from-primary-blue to-light-blue text-deep-navy font-headline text-label-sm tabular-nums'
+              : 'slot-btn px-3 py-3 rounded-xl bg-soft-blue/40 border border-soft-blue text-deep-navy font-headline text-label-sm tabular-nums hover:border-primary-blue';
+          });
+        });
+      });
+
+      document.getElementById('full-booking-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var box = document.getElementById('bk-confirm');
+        box.textContent = isAr
+          ? 'تم تأكيد موعدك المبدئي مع ' + doc.value + ' الساعة ' + activeSlot + '.'
+          : 'Appointment requested with ' + doc.value + ' at ' + activeSlot + '. SMS confirmation sent!';
+        box.classList.remove('hidden');
+      });
+
+      var arDict = {
+        nav_home: 'الرئيسية', nav_services: 'الخدمات', nav_doctors: 'الأطباء', nav_contact: 'تواصل معنا', nav_book: 'احجز الآن',
+        bk_eyebrow: 'حجز خلال 60 ثانية', bk_title: 'احجز موعدك', bk_sub: 'اختر الخدمة والطبيب المفضل والوقت المناسب لك.',
+        bk_service: 'اختر الخدمة', bk_doctor: 'الطبيب المفضل', bk_date: 'التاريخ المفضل', bk_time: 'الوقت المتاح',
+        bk_name: 'الاسم الكامل', bk_phone: 'رقم الهاتف', bk_submit: 'تأكيد الموعد',
+        sum_title: 'ملخص الزيارة', sum_service: 'الخدمة', sum_doctor: 'الطبيب', sum_time: 'الوقت المختار',
+        sum_free: 'مواقف مجانية وإلغاء مرن بدون رسوم',
+        footer_tag: 'رعاية أسنان حديثة في مساحة هادئة ومريحة.', footer_hours_title: 'ساعات العمل',
+        footer_hours_1: 'السبت – الخميس: 9:00 صباحاً – 9:00 مساءً', footer_hours_2: 'الجمعة: 2:00 ظهراً – 8:00 مساءً',
+        footer_loc_title: 'الموقع والتواصل', footer_loc: 'بوليفارد الوصل، مبنى 4، جناح 202'
+      };
+      var enDict = {};
+      document.querySelectorAll('[data-i18n]').forEach(function (el) { enDict[el.getAttribute('data-i18n')] = el.textContent; });
+      document.getElementById('lang-toggle').addEventListener('click', function () {
+        isAr = !isAr;
+        document.documentElement.setAttribute('dir', isAr ? 'rtl' : 'ltr');
+        document.documentElement.setAttribute('lang', isAr ? 'ar' : 'en');
+        document.getElementById('lang-label').textContent = isAr ? 'EN' : 'AR';
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          var k = el.getAttribute('data-i18n');
+          el.textContent = isAr ? (arDict[k] || enDict[k]) : enDict[k];
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

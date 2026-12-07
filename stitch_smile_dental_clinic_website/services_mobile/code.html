@@ -1,0 +1,245 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — Smile Dental Clinic (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#0A1F44',
+        'dark-blue': '#0D3E7C',
+        'primary-blue': '#1579E6',
+        'light-blue': '#5BAFF9',
+        'soft-blue': '#B9DEFF',
+        'ice-blue': '#EAF6FF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'hero-float': '4000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'hero-float': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'hero-float': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=Cairo:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    html[dir="rtl"] body, html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3, html[dir="rtl"] p, html[dir="rtl"] span, html[dir="rtl"] a, html[dir="rtl"] button {
+      font-family: 'Cairo', 'Poppins', 'Inter', sans-serif;
+    }
+    .brand-wordmark { font-family: 'Poppins', sans-serif !important; direction: ltr; unicode-bidi: isolate; }
+  </style>
+</head>
+<body class="bg-ice-blue text-deep-navy font-body antialiased">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Sticky Compact Mobile Header -->
+    <header class="sticky top-0 z-50 bg-deep-navy/95 backdrop-blur-md border-b border-dark-blue">
+      <div class="px-gutter-md h-16 flex items-center justify-between gap-2">
+        <a href="../home-mobile/HomeMobile.html" class="flex items-center gap-2" aria-label="Smile Home">
+          <svg class="w-8 h-8 text-light-blue shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="12" fill="#0D3E7C"></rect>
+            <path d="M10 19.5C12.2 23.5 23.8 23.5 26 19.5" stroke="#5BAFF9" stroke-width="2.8" stroke-linecap="round"></path>
+            <circle cx="13" cy="14" r="1.6" fill="#EAF6FF"></circle>
+            <circle cx="23" cy="14" r="1.6" fill="#EAF6FF"></circle>
+          </svg>
+          <span class="brand-wordmark font-headline text-title-md font-bold text-ice-blue">Smile</span>
+        </a>
+        <div class="flex items-center gap-2">
+          <button id="lang-toggle" type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-dark-blue border border-light-blue/40 text-ice-blue font-headline text-label-sm" aria-label="Toggle language">
+            <span class="material-symbols-outlined text-body-md text-light-blue" aria-hidden="true">translate</span>
+            <span id="lang-label">AR</span>
+          </button>
+          <a href="../book-appointment-mobile/BookAppointmentMobile.html" class="px-4 py-2 rounded-full bg-gradient-to-r from-primary-blue to-light-blue text-deep-navy font-headline text-label-sm" data-i18n="nav_book">Book Now</a>
+          <button id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" class="w-9 h-9 rounded-full bg-dark-blue border border-light-blue/30 text-ice-blue flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+      <nav id="mobile-nav" class="hidden px-gutter-md pb-4 pt-2 border-t border-dark-blue flex flex-col gap-2 bg-deep-navy" aria-label="Mobile Navigation">
+        <a href="../home-mobile/HomeMobile.html" class="py-2 font-headline text-label-lg text-ice-blue" data-i18n="nav_home">Home</a>
+        <a href="ServicesMobile.html" class="py-2 font-headline text-label-lg text-light-blue" data-i18n="nav_services">Services</a>
+        <a href="../doctors-mobile/DoctorsMobile.html" class="py-2 font-headline text-label-lg text-ice-blue" data-i18n="nav_doctors">Doctors</a>
+        <a href="#contact" class="py-2 font-headline text-label-lg text-ice-blue" data-i18n="nav_contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <section class="bg-deep-navy text-ice-blue px-gutter-md py-10 flex flex-col gap-4">
+        <span class="font-headline text-label-lg text-light-blue" data-i18n="srv_page_eyebrow">Clinical Excellence</span>
+        <h1 class="font-headline text-display-lg-mobile text-ice-blue" data-i18n="srv_page_title" data-design-text-token="display-lg-mobile">Our Dental Services</h1>
+        <p class="font-body text-body-md text-soft-blue" data-i18n="srv_page_sub">Digital precision paired with a calm, unhurried experience.</p>
+      </section>
+
+      <section class="bg-ice-blue px-gutter-md py-10 flex flex-col gap-4">
+        <article class="rounded-2xl bg-ice-blue border border-soft-blue p-6 shadow-md shadow-deep-navy/5 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span class="material-symbols-outlined text-primary-blue" aria-hidden="true">auto_awesome</span>
+            <span class="px-3 py-1 rounded-full bg-soft-blue/50 font-headline text-label-sm text-deep-navy tabular-nums">45 min · $290</span>
+          </div>
+          <h2 class="font-headline text-title-lg text-deep-navy" data-i18n="s1_title">LED Teeth Whitening</h2>
+          <p class="font-body text-body-md text-dark-blue" data-i18n="s1_desc">Enamel-safe cold-light whitening up to 6 shades brighter.</p>
+          <a href="../book-appointment-mobile/BookAppointmentMobile.html" class="inline-flex items-center gap-1 font-headline text-label-lg text-dark-blue pt-1"><span data-i18n="book_this">Book</span><span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">arrow_forward</span></a>
+        </article>
+
+        <article class="rounded-2xl bg-ice-blue border border-soft-blue p-6 shadow-md shadow-deep-navy/5 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span class="material-symbols-outlined text-primary-blue" aria-hidden="true">medical_services</span>
+            <span class="px-3 py-1 rounded-full bg-soft-blue/50 font-headline text-label-sm text-deep-navy tabular-nums">60 min · $1,450</span>
+          </div>
+          <h2 class="font-headline text-title-lg text-deep-navy" data-i18n="s2_title">Dental Implants</h2>
+          <p class="font-body text-body-md text-dark-blue" data-i18n="s2_desc">3D CBCT-guided titanium implants with custom porcelain crowns.</p>
+          <a href="../book-appointment-mobile/BookAppointmentMobile.html" class="inline-flex items-center gap-1 font-headline text-label-lg text-dark-blue pt-1"><span data-i18n="book_this">Book</span><span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">arrow_forward</span></a>
+        </article>
+
+        <article class="rounded-2xl bg-ice-blue border border-soft-blue p-6 shadow-md shadow-deep-navy/5 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span class="material-symbols-outlined text-primary-blue" aria-hidden="true">straighten</span>
+            <span class="px-3 py-1 rounded-full bg-soft-blue/50 font-headline text-label-sm text-deep-navy tabular-nums">4–8 mo · $2,100</span>
+          </div>
+          <h2 class="font-headline text-title-lg text-deep-navy" data-i18n="s3_title">Clear Aligners</h2>
+          <p class="font-body text-body-md text-dark-blue" data-i18n="s3_desc">Discreet removable trays designed from intraoral 3D scans.</p>
+          <a href="../book-appointment-mobile/BookAppointmentMobile.html" class="inline-flex items-center gap-1 font-headline text-label-lg text-dark-blue pt-1"><span data-i18n="book_this">Book</span><span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">arrow_forward</span></a>
+        </article>
+
+        <article class="rounded-2xl bg-ice-blue border border-soft-blue p-6 shadow-md shadow-deep-navy/5 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span class="material-symbols-outlined text-primary-blue" aria-hidden="true">healing</span>
+            <span class="px-3 py-1 rounded-full bg-soft-blue/50 font-headline text-label-sm text-deep-navy tabular-nums">50 min · $420</span>
+          </div>
+          <h2 class="font-headline text-title-lg text-deep-navy" data-i18n="s4_title">Root Canal Therapy</h2>
+          <p class="font-body text-body-md text-dark-blue" data-i18n="s4_desc">Microscopic endodontic treatment to save natural teeth comfortably.</p>
+          <a href="../book-appointment-mobile/BookAppointmentMobile.html" class="inline-flex items-center gap-1 font-headline text-label-lg text-dark-blue pt-1"><span data-i18n="book_this">Book</span><span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">arrow_forward</span></a>
+        </article>
+
+        <article class="rounded-2xl bg-ice-blue border border-soft-blue p-6 shadow-md shadow-deep-navy/5 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span class="material-symbols-outlined text-primary-blue" aria-hidden="true">clean_hands</span>
+            <span class="px-3 py-1 rounded-full bg-soft-blue/50 font-headline text-label-sm text-deep-navy tabular-nums">35 min · $120</span>
+          </div>
+          <h2 class="font-headline text-title-lg text-deep-navy" data-i18n="s5_title">Ultrasonic Cleaning</h2>
+          <p class="font-body text-body-md text-dark-blue" data-i18n="s5_desc">Warm-water biofilm therapy that removes plaque gently.</p>
+          <a href="../book-appointment-mobile/BookAppointmentMobile.html" class="inline-flex items-center gap-1 font-headline text-label-lg text-dark-blue pt-1"><span data-i18n="book_this">Book</span><span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">arrow_forward</span></a>
+        </article>
+
+        <article class="rounded-2xl bg-ice-blue border border-soft-blue p-6 shadow-md shadow-deep-navy/5 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span class="material-symbols-outlined text-primary-blue" aria-hidden="true">child_care</span>
+            <span class="px-3 py-1 rounded-full bg-soft-blue/50 font-headline text-label-sm text-deep-navy tabular-nums">30 min · $95</span>
+          </div>
+          <h2 class="font-headline text-title-lg text-deep-navy" data-i18n="s6_title">Kids Dentistry</h2>
+          <p class="font-body text-body-md text-dark-blue" data-i18n="s6_desc">Friendly pediatric checkups and sealants in a calm suite.</p>
+          <a href="../book-appointment-mobile/BookAppointmentMobile.html" class="inline-flex items-center gap-1 font-headline text-label-lg text-dark-blue pt-1"><span data-i18n="book_this">Book</span><span class="material-symbols-outlined text-title-md text-primary-blue" aria-hidden="true">arrow_forward</span></a>
+        </article>
+      </section>
+    </main>
+
+    <footer id="contact" class="bg-deep-navy text-ice-blue px-gutter-md py-10 border-t border-dark-blue flex flex-col gap-6">
+      <div class="flex items-center gap-2">
+        <svg class="w-8 h-8 text-light-blue" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="12" fill="#0D3E7C"></rect>
+          <path d="M10 19.5C12.2 23.5 23.8 23.5 26 19.5" stroke="#5BAFF9" stroke-width="2.8" stroke-linecap="round"></path>
+        </svg>
+        <span class="brand-wordmark font-headline text-title-md font-bold text-ice-blue">Smile</span>
+      </div>
+      <div class="flex flex-col gap-1">
+        <p class="font-body text-label-sm text-soft-blue" data-i18n="footer_hours_1">Sat – Thu: 9:00 AM – 9:00 PM</p>
+        <p class="font-body text-label-sm text-soft-blue" data-i18n="footer_loc">Al Wasl Boulevard, Building 4, Suite 202</p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var menuBtn = document.getElementById('menu-btn');
+      var mobileNav = document.getElementById('mobile-nav');
+      menuBtn.addEventListener('click', function () {
+        var open = !mobileNav.classList.contains('hidden');
+        mobileNav.classList.toggle('hidden', open);
+        menuBtn.setAttribute('aria-expanded', String(!open));
+      });
+      var isAr = false;
+      var arDict = {
+        nav_home: 'الرئيسية', nav_services: 'الخدمات', nav_doctors: 'الأطباء', nav_contact: 'تواصل معنا', nav_book: 'احجز الآن',
+        srv_page_eyebrow: 'التميز الطبي', srv_page_title: 'خدمات طب الأسنان', srv_page_sub: 'دقة رقمية وتجربة هادئة مصممة لراحتك.',
+        s1_title: 'تبييض الأسنان بالليزر', s1_desc: 'تبييض آمن للمينا يفتح لون الأسنان حتى 6 درجات.',
+        s2_title: 'زراعة الأسنان', s2_desc: 'زراعات تيتانيوم موجهة ثلاثية الأبعاد مع تيجان خزفية.',
+        s3_title: 'التقويم الشفاف', s3_desc: 'قوالب شفافة مصممة بالمسح الرقمي ثلاثي الأبعاد.',
+        s4_title: 'علاج الجذور', s4_desc: 'علاج مجهري لإنقاذ الأسنان الطبيعية براحة تامة.',
+        s5_title: 'تنظيف الأسنان بالموجات', s5_desc: 'علاج بالماء الدافئ يزيل البلاك بلطف.',
+        s6_title: 'طب أسنان الأطفال', s6_desc: 'فحوصات ممتعة وسدادات الشقوق في جناح مخصص للأطفال.',
+        book_this: 'احجز',
+        footer_hours_1: 'السبت – الخميس: 9:00 صباحاً – 9:00 مساءً', footer_loc: 'بوليفارد الوصل، مبنى 4، جناح 202'
+      };
+      var enDict = {};
+      document.querySelectorAll('[data-i18n]').forEach(function (el) { enDict[el.getAttribute('data-i18n')] = el.textContent; });
+      document.getElementById('lang-toggle').addEventListener('click', function () {
+        isAr = !isAr;
+        document.documentElement.setAttribute('dir', isAr ? 'rtl' : 'ltr');
+        document.documentElement.setAttribute('lang', isAr ? 'ar' : 'en');
+        document.getElementById('lang-label').textContent = isAr ? 'EN' : 'AR';
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          var k = el.getAttribute('data-i18n');
+          el.textContent = isAr ? (arDict[k] || enDict[k]) : enDict[k];
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

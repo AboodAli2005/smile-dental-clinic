@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Smile Dental Clinic — Live Doctor Notifications & Appointment Portal.">
+  <title>Smile — Doctor Notifications Portal</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700&family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <!-- Sticky Header -->
+    <header class="site-header is-scrolled" id="portal-header">
+      <div class="container header-inner">
+        <a href="/" class="brand-link" aria-label="Smile Home" data-i18n-aria="brand_aria">
+          <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="12" fill="#0D3E7C"></rect>
+            <path d="M10 19.5C12.2 23.5 23.8 23.5 26 19.5" stroke="#5BAFF9" stroke-width="2.8" stroke-linecap="round"></path>
+            <circle cx="13" cy="14" r="1.6" fill="#EAF6FF"></circle>
+            <circle cx="23" cy="14" r="1.6" fill="#EAF6FF"></circle>
+          </svg>
+          <span class="brand-wordmark">Smile</span>
+        </a>
+
+        <div class="header-actions">
+          <button id="portal-lang-toggle" type="button" class="lang-toggle" aria-label="Switch language to Arabic">
+            <svg class="icon-sm icon-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 8l6 6"></path>
+              <path d="M4 14l6-6 2-3"></path>
+              <path d="M2 5h12"></path>
+              <path d="M7 2h1"></path>
+              <path d="M22 22l-5-10-5 10"></path>
+              <path d="M14 18h6"></path>
+            </svg>
+            <span id="portal-lang-label">AR</span>
+          </button>
+
+          <a href="/" class="btn-cta btn-nav" data-i18n="back_to_clinic">Back to Clinic</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="site-main">
+      <!-- Dark Navy Portal Summary Header -->
+      <section class="portal-hero">
+        <div class="container portal-hero-row">
+          <div class="section-heading-group">
+            <div class="portal-live-pill">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span data-i18n="live_badge">Live · Auto-refreshes every 8s</span>
+            </div>
+            <h1 class="section-title section-title--dark" data-i18n="portal_title">Doctor Notifications Portal</h1>
+            <p class="hero-subtitle" data-i18n="portal_sub">
+              Instant notifications and patient booking details synced directly with Neon Postgres.
+            </p>
+          </div>
+
+          <div class="portal-summary-grid">
+            <div class="portal-stat-card">
+              <span id="stat-unread" class="portal-stat-val">0</span>
+              <span class="portal-stat-lbl" data-i18n="stat_unread">Unread Alerts</span>
+            </div>
+            <div class="portal-stat-card">
+              <span id="stat-confirmed" class="portal-stat-val">0</span>
+              <span class="portal-stat-lbl" data-i18n="stat_confirmed">Confirmed</span>
+            </div>
+            <div class="portal-stat-card">
+              <span id="stat-total" class="portal-stat-val">0</span>
+              <span class="portal-stat-lbl" data-i18n="stat_total">Total Bookings</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Notifications Feed -->
+      <section class="portal-main">
+        <div class="container">
+          <div class="portal-toolbar">
+            <div class="portal-filters" role="tablist" aria-label="Filter by doctor" data-i18n-aria="filter_aria">
+              <button type="button" class="filter-pill is-active" data-doctor-filter="all" data-i18n="filter_all">All Doctors</button>
+              <button type="button" class="filter-pill" data-doctor-filter="sarah" data-i18n="doc1_name">Dr. Sarah Al-Mansoor</button>
+              <button type="button" class="filter-pill" data-doctor-filter="omar" data-i18n="doc2_name">Dr. Omar Haddad</button>
+              <button type="button" class="filter-pill" data-doctor-filter="leila" data-i18n="doc3_name">Dr. Leila Farouk</button>
+            </div>
+
+            <div class="portal-toolbar-actions">
+              <button id="mark-all-btn" type="button" class="btn-portal-action" data-i18n="mark_all_read">Mark All Read</button>
+              <button id="refresh-btn" type="button" class="btn-cta btn-portal-link" data-i18n="refresh_btn">Refresh</button>
+            </div>
+          </div>
+
+          <div id="portal-toast" class="portal-toast" role="status" aria-live="polite" hidden></div>
+
+          <div id="notifications-list" class="notifications-list"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="doctor.js"></script>
+</body>
+</html>
